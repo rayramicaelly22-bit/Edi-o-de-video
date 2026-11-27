@@ -113,7 +113,7 @@ Audio: runway beat, pigeon flapping, cartoon tumbling sounds, a loud phone buzz 
 
 ---
 
-## TAKE 5 — "A conta não fecha!"
+## TAKE 5 — "Matemática, por que você me odeia?"
 
 **Começa:** o Zé caído na calçada, tirando o celular do bolso. **Termina:** o Zé ficando cinza e paralisado.
 **Texto na edição:** "FATURA: PARCELA 1 DE 12" · "12 × R$ 60 = R$ 720" · "R$ 720 − R$ 600 = R$ 120 DE JUROS" · "MESADA R$ 50 < PARCELA R$ 60"
