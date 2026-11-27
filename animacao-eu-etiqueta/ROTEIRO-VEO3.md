@@ -1,80 +1,49 @@
-# EU, ETIQUETA™ — roteiro para Veo 3
+# EU, ETIQUETA™ — roteiro para Veo 3 (versão 2)
 
-Vídeo curto (8 takes de 8 s, cerca de 1 min), horizontal 16:9, inspirado em "Eu, etiqueta", de Carlos Drummond de Andrade, com a matemática do consumo.
+## A história (o fio que liga tudo)
+
+O Zé quer um tênis para "virar alguém". Compra parcelado sem fazer a conta, a loja empurra mais coisas, ele se cobre de marcas, some no meio delas e a parcela não cabe na mesada. Vira produto na vitrine, como no poema: "eu sou a coisa". No fim o leitor da loja dá erro, porque ele é uma pessoa. O Zé arranca as etiquetas e aprende a fazer a conta antes.
+
+**Ligação com o poema:** perder o nome para as marcas e virar "coisa".
+**Educação financeira:** o "sem juros" que custa mais, a parcela maior que a mesada e o hábito de fazer a conta antes de comprar.
+
+7 takes de 8 s (cerca de 56 s), horizontal 16:9.
 
 ## Como usar
 
-- Cole **um take por geração**. Cada prompt já vem completo, com o estilo, os personagens e as vozes. O Veo não lembra do take anterior.
-- **Não mude nenhuma palavra dos blocos de personagem e de voz.** É isso que mantém o Zé e as vozes iguais em todos os takes.
-- Se o seu Veo tiver **imagem de referência** (Ingredients ou Frames to Video), gere primeiro uma imagem do Zé com o bloco do personagem e use essa imagem em todos os takes. Ajuda muito na consistência.
-- As marcas são todas inventadas e escritas nas etiquetas e placas do vídeo. Os nomes são curtos para o Veo acertar. Se algum sair torto, corrija na edição (CapCut, por exemplo). Os números e as citações ficam para a edição, na lista **"Texto na edição"** de cada take.
+- Gere na ordem. **Cada take começa no último quadro do anterior.** Se o seu Veo tiver **Extend** ou **Frames to Video**, use o último quadro do take anterior como primeiro quadro do próximo. É isso que deixa a história contínua.
+- Cole o prompt inteiro, sem mudar os blocos do Zé, do Sistema e das vozes.
+- Números e citações entram na edição (lista "Texto na edição"). O Veo só escreve os nomes das marcas.
 
 ---
 
-## Marcas inventadas
+## TAKE 1 — "Com esse tênis eu viro alguém"
 
-| Marca | Onde aparece | A piada |
-|---|---|---|
-| **LOGOLOGO** | a loja, o Sistema e as etiquetas do Zé | a marca que é só logo |
-| **VOA-VOA** | o tênis com asinhas | o preço voa junto |
-| **MARCALINDA** | patches na roupa | |
-| **GRIFINHO** | patches na roupa | "grife" no diminutivo |
-| **BONÉTICO** | boné | boné + estético |
-| **VISTA$** | óculos | você vê o preço com cifrão |
-| **ZUMZUM** | fone | |
-| **PESADONA** | mochila | pesa nas costas e no bolso |
-| **BOLSO FURADO** | banner da Black Friday | o nome já é o aviso |
-| **COISA 2.0** | etiqueta de preço do Zé na vitrine | referência ao "eu sou a coisa" do poema |
-
-## Blocos fixos (já estão dentro de cada prompt)
-
-**ZÉ (personagem):**
-> Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
-
-**VOZ DO ZÉ:**
-> Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent.
-
-**SISTEMA DA LOJA (personagem):**
-> the Store System, a wall-mounted screen with a dark-gray frame and a glowing turquoise display showing a simple cartoon robot face: two black rectangular eyes and a black rectangular mouth that moves when it talks.
-
-**VOZ DO SISTEMA:**
-> Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent.
-
-**NARRADORA (só voz):**
-> Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent.
-
-**ESTILO:**
-> Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
-
----
-
-## TAKE 1 — O Zé e o tênis (quarto)
-
-**O que acontece:** o Zé está na cama vendo o celular e fica obcecado por um tênis.
-**Texto na edição:** "ESSE É O ZÉ" · "SALDO: R$ 3,00 + 1 chiclete"
+**Começa:** o Zé deitado na cama, olhando o celular. **Termina:** o Zé saindo correndo pela porta do quarto.
+**Texto na edição:** "ZÉ · 16 ANOS · MESADA: R$ 50"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
 Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
 
-Scene: a cozy, colorful teenage bedroom in the morning, sunlight through the window, posters on the wall, an unmade purple bed. Zé lies on the bed scrolling on his phone; the phone screen glows on his face. On the phone screen there is an ad for flashy sneakers with tiny wings and the brand name "VOA-VOA". He suddenly sits up, eyes wide and sparkling, holding the phone close to his face, and a cartoon drop of drool falls from his mouth.
+Scene: a cozy, colorful teenage bedroom in the morning. Zé lies on his purple bed scrolling on his phone. The phone shows an ad for shiny golden sneakers with tiny wings and the brand name "VOA-VOA". Zé's eyes turn into sparkling stars, he jumps up from the bed, grabs his backpack and runs out through the bedroom door in a cartoon dust cloud.
 
-Camera: slow push-in from a medium shot to a close-up on Zé's amazed face.
+Camera: close-up on the phone screen, then on Zé's starry eyes, then a wide shot as he runs out the door.
 
 Dialogue:
-Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "Esse é o Zé. Saldo: três reais e um chiclete."
-Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, dramatically: "Gente... todo mundo tá com o tênis Voa-Voa!"
+Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "Esse é o Zé. Mesada: cinquenta reais."
+Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, dreamy: "Com esse tênis, eu viro alguém!"
 
-Audio: light, bouncy comedy music; a notification "ping" from the phone.
+Audio: bouncy comedy music, phone notification ping, cartoon running whoosh.
 ```
 
 ---
 
-## TAKE 2 — "Identidade não encontrada" (entrada da loja)
+## TAKE 2 — "Parcela! Parcela tudo!"
 
-**O que acontece:** o Zé entra na loja e o Sistema diz que ele não tem identidade.
-**Texto na edição:** "IDENTIDADE NÃO ENCONTRADA"
+**Começa:** o Zé entrando correndo pela porta da loja. **Termina:** o Zé com o tênis dourado nos pés e uma etiqueta gigante pendurada.
+**Texto na edição:** "R$ 600 À VISTA" · "12x DE R$ 60 'SEM JUROS'"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
@@ -83,152 +52,130 @@ Characters:
 Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
 the Store System, a wall-mounted screen with a dark-gray frame and a glowing turquoise display showing a simple cartoon robot face: two black rectangular eyes and a black rectangular mouth that moves when it talks.
 
-Scene: inside a shiny, over-the-top fashion store called "LOGOLOGO", with a giant pink neon sign that reads "LOGOLOGO", shelves of folded colorful clothes and clothing racks. Zé walks in excited and stops under the Store System screen, which scans him with a thin turquoise light beam. Zé looks up, confused, scratching his head.
+Scene: continuing from the previous shot, Zé bursts running through the glass door of a shiny fashion store with a giant pink neon sign that reads "LOGOLOGO". The golden winged sneakers "VOA-VOA" sit on a glowing pedestal. The Store System screen on the wall talks to him. Zé, without thinking, slaps his card on the counter; in a sparkle, the golden winged sneakers appear on his feet, with a giant yellow tag hanging from them.
 
-Camera: wide shot of the store, then cut to a low-angle shot of the Store System talking, then a reaction close-up of Zé.
+Camera: wide shot of Zé entering, close-up of the Store System, then a low shot of the sneakers appearing on Zé's feet.
 
 Dialogue:
-Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent. The Store System says: "Bem-vindo à Logologo! Identidade não encontrada. Deseja parcelar uma?"
-Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, confused: "Ué... meu nome é Zé!"
+Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent. The Store System says: "Voa-Voa: seiscentos. Ou doze de sessenta, sem juros!"
+Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, excited, without thinking: "Parcela! Parcela tudo!"
 
-Audio: electronic scanning beep, store background music.
+Audio: store music, cash register "ka-ching", magical sparkle sound.
 ```
 
 ---
 
-## TAKE 3 — Saindo do provador
+## TAKE 3 — "Ué... cadê eu?"
 
-**O que acontece:** o Zé sai do provador coberto de etiquetas e "esquece" o próprio nome.
-**Texto na edição:** nada (as marcas já aparecem nas etiquetas)
+**Começa:** o Zé de tênis dourado, no meio da loja. **Termina:** o Zé coberto de marcas, saindo pela porta da loja.
+**Texto na edição:** nada (as marcas aparecem nas etiquetas)
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
-Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
+Characters:
+Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. Now he wears shiny golden winged sneakers instead.
+the Store System, a wall-mounted screen with a dark-gray frame and a glowing turquoise display showing a simple cartoon robot face: two black rectangular eyes and a black rectangular mouth that moves when it talks.
 
-Scene: a pink fitting-room curtain swings open dramatically. Zé steps out posing proudly, but his light-blue hoodie, jeans and sneakers are now covered with dozens of big yellow clothing tags and shiny logo patches reading "LOGOLOGO", "MARCALINDA" and "GRIFINHO". A giant yellow tag that reads "LOGOLOGO PREMIUM" hangs from his jeans. He starts to introduce himself, then freezes, looking down at the giant tag in shock.
+Scene: continuing in the same "LOGOLOGO" store. Robotic arms come out of the walls and quickly put more items on Zé, each with a yellow tag: a cap "BONÉTICO", sunglasses "VISTA$", a huge backpack "PESADONA", and logo patches "LOGOLOGO" all over his light-blue hoodie. Zé turns to a big mirror: the reflection shows only a pile of logos and tags, his face completely hidden. He waves at the mirror, confused, then wobbles out of the store like a penguin under all the weight.
 
-Camera: medium shot, quick snap zoom into Zé's shocked face on the last word.
+Camera: medium shot of the robotic arms dressing Zé, then over-the-shoulder shot into the mirror.
 
 Dialogue:
-Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, proudly then shocked: "Prazer, meu nome é... Logologo Premium?! Peraí!"
+Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent. The Store System says: "Combo ativado! Leva mais, paga depois!"
+Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, confused, looking at the mirror: "Ué... cadê eu?"
 
-Audio: curtain swoosh, a comedic "record scratch" sound on the shock.
+Audio: fast mechanical sounds, a cartoon "pop" for each item, a confused trombone.
 ```
 
 ---
 
 ## TAKE 4 — O Drummond já avisava
 
-**O que acontece:** a narradora liga a cena ao poema enquanto o Zé desfila coberto de logos.
-**Texto na edição:** a citação: *"Em minha calça está grudado um nome / que não é meu de batismo ou de cartório"* — Carlos Drummond de Andrade
+**Começa:** o Zé coberto de marcas, saindo da loja para a rua. **Termina:** o celular do Zé vibrando no bolso, e ele parando.
+**Texto na edição:** *"Em minha calça está grudado um nome / que não é meu de batismo ou de cartório"* — Carlos Drummond de Andrade
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
-Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. His clothes are covered with big yellow clothing tags and shiny logo patches reading "LOGOLOGO", "MARCALINDA" and "GRIFINHO".
+Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. Now he wears shiny golden winged sneakers, a cap "BONÉTICO", sunglasses "VISTA$", a huge backpack "PESADONA" and logo patches "LOGOLOGO" all over his hoodie, with yellow tags hanging everywhere.
 
-Scene: a bright shopping mall corridor. Zé walks in slow motion like a runway model, chin up, while more items fall from above and stick to him one after another, each with its brand name on a yellow tag: a cap "BONÉTICO", sunglasses "VISTA$", headphones "ZUMZUM", a huge backpack "PESADONA". In the end he looks like a walking billboard and can barely walk, wobbling like a penguin.
+Scene: continuing from the previous shot, Zé walks out of the store onto a sunny city sidewalk, posing like a runway model, chin up. People on the street look at him and point; a kid asks for an autograph, but signs it on the tag instead of on paper. Zé smiles proudly. Then his phone buzzes loudly in his pocket and he stops walking.
 
-Camera: tracking shot moving alongside Zé, slightly low angle.
+Camera: tracking shot alongside Zé, slightly low angle; ends on a close-up of his vibrating pocket.
 
 Dialogue:
-Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "O Drummond já avisava: um nome grudado na calça que não é de batismo, nem de cartório."
+Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "O Drummond já avisava: um nome grudado na roupa que não é de batismo, nem de cartório."
 
-Audio: playful runway beat, a cartoon "pop" each time an item sticks to Zé.
+Audio: runway beat, street sounds, a loud phone buzz that cuts the music.
 ```
 
 ---
 
-## TAKE 5 — A matemática da logo
+## TAKE 5 — "A conta não fecha!"
 
-**O que acontece:** a mesma camiseta, sem logo e com logo, e a conta dos 400%.
-**Texto na edição:** "R$ 40" · "R$ 200" · "200 − 40 = R$ 160" · "160 ÷ 40 = 4 → 400% A MAIS"
+**Começa:** o Zé parado na calçada, tirando o celular do bolso. **Termina:** o Zé ficando cinza e paralisado.
+**Texto na edição:** "FATURA: PARCELA 1 DE 12" · "12 × R$ 60 = R$ 720" · "R$ 720 − R$ 600 = R$ 120 DE JUROS" · "MESADA R$ 50 < PARCELA R$ 60"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
-Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
+Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. Now he wears shiny golden winged sneakers, a cap "BONÉTICO", sunglasses "VISTA$", a huge backpack "PESADONA" and logo patches "LOGOLOGO" all over his hoodie, with yellow tags hanging everywhere.
 
-Scene: in the fashion store, Zé holds up two identical plain white t-shirts, one in each hand; the only difference is that one has a small shiny logo patch reading "LOGOLOGO". Two big yellow price tags float next to the shirts. Zé looks from one shirt to the other, his jaw dropping lower and lower. Glowing cartoon math symbols (plus, minus, division, percent) swirl around his head.
+Scene: continuing on the same sunny sidewalk, Zé takes the phone out of his pocket and reads it. Twelve cartoon coins fly out of his pocket one by one and disappear into the sky, while his wallet opens and a single moth flies out. The tiny wings of his golden sneakers droop. Zé's colors slowly fade to gray and he freezes like a statue.
 
-Camera: static medium shot, then a slow dramatic push-in on Zé's face.
+Camera: close-up of Zé reading the phone, then a medium shot of the coins flying away, ending on Zé frozen and gray.
 
 Dialogue:
-Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, outraged: "Quarenta reais... e com a logo, duzentos?!"
-Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "Cento e sessenta só pelo desenho. Quatrocentos por cento a mais!"
+Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "Doze de sessenta: setecentos e vinte. E a mesada? Cinquenta."
+Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, panicking: "A conta não fecha!"
 
-Audio: cash register "ka-ching", comedic suspense music.
+Audio: coins clinking away one by one, a sad cartoon "wah-wah" trombone.
 ```
 
 ---
 
-## TAKE 6 — Black Friday do desconto zero
+## TAKE 6 — "Eu sou a coisa, coisamente"
 
-**O que acontece:** o preço sobe de 100 para 200 e "cai" pela metade: desconto real, zero.
-**Texto na edição:** "MEGA PROMO BOLSO FURADO" (se não aparecer no banner) · "OUTUBRO: R$ 100" · "NOVEMBRO: R$ 200" · "−50% = R$ 100" · "DESCONTO REAL: R$ 0"
-
-```
-Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
-
-Characters:
-Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
-the Store System, a wall-mounted screen with a dark-gray frame and a glowing turquoise display showing a simple cartoon robot face: two black rectangular eyes and a black rectangular mouth that moves when it talks.
-
-Scene: night, the store front glows with flashing black-and-yellow lights, confetti and a huge banner that reads "BOLSO FURADO". Shoppers run in like a stampede. The Store System screen flashes party colors and shouts. A giant yellow price tag next to Zé inflates up like a balloon, then shrinks back to its original size. Zé, holding a calculator that starts smoking, slowly turns to the camera with a deadpan "really?" expression.
-
-Camera: wide shot of the flashing store front, then a quick cut to a close-up of Zé breaking the fourth wall.
-
-Dialogue:
-Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent. The Store System says: "Black Friday! Cinquenta por cento de desconto!"
-Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says: "Subiu de cem pra duzentos... e caiu pra cem. Desconto: zero."
-
-Audio: hype electronic sale music, air-horn, a deflating balloon sound.
-```
-
----
-
-## TAKE 7 — "Eu sou a coisa, coisamente"
-
-**O que acontece:** o Zé vira produto dentro da vitrine, em tom de drama de novela (cômico).
-**Texto na edição:** a citação: *"Meu nome novo é coisa. / Eu sou a coisa, coisamente."* — Carlos Drummond de Andrade
+**Começa:** o Zé cinza e paralisado na calçada. **Termina:** o Zé como manequim na vitrine da LOGOLOGO, com um código de barras.
+**Texto na edição:** *"Meu nome novo é coisa. / Eu sou a coisa, coisamente."* — Carlos Drummond de Andrade
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
-Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
+Character: Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. Now he wears shiny golden winged sneakers, a cap "BONÉTICO", sunglasses "VISTA$", a huge backpack "PESADONA" and logo patches "LOGOLOGO" all over his hoodie, with yellow tags hanging everywhere. His colors are faded to gray.
 
-Scene: night, inside a glass shop display window lit by a single dramatic spotlight. Zé stands frozen on a rotating pedestal like a mannequin; a big black-and-white barcode slowly appears across the front of his light-blue hoodie and a yellow price tag that reads "COISA 2.0" hangs from his ear. His colors slowly fade to gray. Only his eyes move, darting left and right in exaggerated soap-opera drama.
+Scene: continuing from the previous shot, the gray, frozen Zé is lifted by two robotic arms and placed inside the glass display window of the "LOGOLOGO" store, on a rotating pedestal, under a single dramatic spotlight. A big black-and-white barcode appears across his hoodie and a yellow price tag that reads "COISA" hangs from his ear. Only his eyes move, darting left and right in exaggerated soap-opera drama.
 
-Camera: three quick dramatic zoom-ins on Zé's face (soap-opera style), then a slow pull-back revealing the display window.
+Camera: three quick dramatic zoom-ins on Zé's face (soap-opera style), then a slow pull-back showing him inside the display window.
 
 Dialogue:
 Narrator's voice (off-screen voice-over): warm, witty young adult Brazilian woman, upbeat storyteller tone, native Brazilian Portuguese accent. She says, in an exaggerated dramatic tone: "Meu nome novo é coisa. Eu sou a coisa, coisamente."
 
-Audio: three "dun dun DUN" dramatic stings synced with the zooms, then a slow melancholic-comedic violin.
+Audio: three "dun dun DUN" dramatic stings synced with the zooms, then a melodramatic violin.
 ```
 
 ---
 
-## TAKE 8 — Plot twist: "Isso é uma pessoa"
+## TAKE 7 — "Isso é uma pessoa"
 
-**O que acontece:** o leitor de código de barras dá erro, e o Zé arranca a etiqueta e retoma o próprio nome.
-**Texto na edição:** "ERRO 404: ISSO É UMA PESSOA" · "ANTES DE COMPRAR, FAZ A CONTA" · créditos: *Inspirado em "Eu, etiqueta", de Carlos Drummond de Andrade* + nomes da equipe
+**Começa:** o Zé manequim na vitrine. **Termina:** o Zé livre, colocando uma moeda num cofrinho.
+**Texto na edição:** "ERRO: ISSO É UMA PESSOA" · "ANTES DE COMPRAR, FAZ A CONTA" · créditos: *Inspirado em "Eu, etiqueta", de Carlos Drummond de Andrade* + nomes da equipe
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs and tags, in big bold capital letters.
 
 Characters:
-Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles.
+Zé, a 16-year-old Brazilian boy, 3D animated cartoon style like a Pixar movie, light-brown skin, big expressive brown eyes, thick dark eyebrows, short messy dark-brown hair, slim build, wearing a light-blue hoodie with white drawstrings, dark-blue jeans and white sneakers with red soles. At the start he is gray, covered with brand items, yellow tags and a barcode on his hoodie.
 the Store System, a wall-mounted screen with a dark-gray frame and a glowing turquoise display showing a simple cartoon robot face: two black rectangular eyes and a black rectangular mouth that moves when it talks.
 
-Scene: in the fashion store, a red laser scanner beam sweeps over Zé's barcode. The Store System screen flashes red and its eyes turn into two X's. Zé's colors come back to full brightness, he smiles with confidence, rips the barcode and all the tags off his light-blue hoodie and throws them in the air like confetti. The tags fall on the Store System screen, covering its face. Zé walks out of the store into bright sunlight, doing a goofy victory dance.
+Scene: continuing inside the "LOGOLOGO" display window, a red laser scanner beam sweeps over the barcode on Zé's hoodie. The Store System screen flashes red and its eyes turn into two X's. Zé's colors come back to full brightness, he smiles, rips off the barcode, the tags and all the brand items and throws them in the air like confetti; they fall on the Store System screen, covering its face. Back in his simple light-blue hoodie and his own white sneakers with red soles, Zé steps out of the window into the sunlight and drops a coin into a pink piggy bank, with a wink to the camera.
 
-Camera: close-up of the red scanner beam, cut to the Store System, then a wide heroic slow-motion shot of Zé ripping off the tags.
+Camera: close-up of the red scanner beam, cut to the Store System with X eyes, then a wide heroic slow-motion shot of Zé ripping off the tags, ending on a close-up of the wink.
 
 Dialogue:
 Store System's voice: robotic, monotone, slightly metallic and echoing, like an automated store announcement, native Brazilian Portuguese accent. The Store System says: "Erro. Isso é... uma pessoa."
-Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, confidently: "Meu nome é Zé. Sem etiqueta... e sem parcela!"
+Zé's voice: youthful, energetic Brazilian teenage boy, slightly high-pitched, playful and expressive, native Brazilian Portuguese accent. Zé says, confidently: "Meu nome é Zé. E agora eu faço a conta antes!"
 
-Audio: error buzzer, then triumphant upbeat music swelling.
+Audio: error buzzer, then triumphant upbeat music, a coin "clink" in the piggy bank.
 ```
