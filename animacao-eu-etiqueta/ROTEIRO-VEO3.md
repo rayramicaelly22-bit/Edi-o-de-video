@@ -1,198 +1,204 @@
-# ABACATUDO E AS PARCELINHAS — roteiro para Veo 3
+# SÓ UMA OLHADINHA — roteiro para Veo 3 (Abacatudo e Moranguete)
 
 ## A história
 
-O Abacatudo compra um tênis no "compre agora, pague depois". Junto com a caixa chega uma **Parcelinha**, um bichinho laranja fofinho que é a parcela da compra. Cada compra nova traz mais Parcelinhas, e elas comem os lanches dele, lotam o quarto e **crescem** (são os juros). O Abacatudo fica tão coberto de marcas que nem se reconhece. Aí a **Moranguete** chega com a calculadora, faz a conta e salva o namorado. No fim, o Abacatudo guarda dinheiro, compra à vista e despacha a última Parcelinha.
+O Abacatudo trabalha em três empregos e não tem nada. A Moranguete "só vai dar uma olhadinha nas promoções". Quando ele volta, a casa está lotada de caixas, e de cada caixa sai uma **Parcelinha**, um bichinho laranja que é a parcela da compra. As Parcelinhas comem a janta dele, chamam ele de "papai" e crescem com os juros, até expulsarem o Abacatudo da cama: ele vai dormir na casinha do Caramelo. Ele faz a conta feito detetive maluco, a Moranguete desmaia e se despede chorando do cartão de crédito. Meses depois, tudo em ordem... até chegar uma notificação de promoção.
 
-**Temas:** consumismo, perder a identidade pras marcas, juros escondido no "sem juros", parcela maior que a sobra do mês, guardar antes de comprar.
+**Temas:** consumismo e compra por impulso, parcelamento e juros, gastar mais do que se ganha, guardar antes de comprar.
 
 7 takes de 8 s (cerca de 56 s), horizontal 16:9.
 
 ## Como usar
 
-- Gere na ordem. Cada take começa onde o anterior terminou. Se o seu Veo tiver **Extend** ou **Frames to Video**, use o último quadro de um take como primeiro quadro do próximo.
+- Use a **foto do Abacatudo e da Moranguete como imagem de referência** em todos os takes, se o seu Veo permitir.
+- Gere na ordem. Cada take começa onde o anterior terminou. Com **Extend** ou **Frames to Video**, use o último quadro de um take como primeiro quadro do próximo.
 - Cole o prompt inteiro e **não mude os blocos dos personagens e das vozes**.
 - Números entram na edição (lista "Texto na edição"). O Veo só escreve os nomes das marcas.
 
 ## Personagens
 
-- **Abacatudo:** abacate marombeiro, gigante e musculoso, de bermuda azul-marinho. É o consumista da história.
-- **Parcelinhas:** bichinhos laranja e peludinhos, com uma etiqueta amarela na orelha. Começam fofinhos e com voz fininha; quando crescem, ficam enormes e com voz grossa.
-- **Moranguete:** a namorada do Abacatudo, um morango de cropped branco e short jeans, com uma calculadora rosa. Faz conta mais rápido que banco.
+- **Abacatudo:** abacate marombeiro, gigante, de bermuda azul-marinho. Trabalha em três empregos (capacete de obra, mochila de entregador e colete laranja) e vive morto de cansaço.
+- **Moranguete:** morango de cropped branco e short jeans, viciada em promoção.
+- **Parcelinhas:** bichinhos laranja e peludinhos, com uma etiqueta amarela na orelha. Fofinhos e de voz fininha; quando crescem, ficam enormes e de voz grossa.
+- **Caramelo:** o cachorro vira-lata caramelo da casa.
 
 ---
 
-## TAKE 1 — "Problema do Abacatudo do futuro"
+## TAKE 1 — "Só uma olhadinha"
 
-**Começa:** o Abacatudo no quarto, vendo o celular. **Termina:** o Abacatudo apertando "comprar".
-**Texto na edição:** "TÊNIS VOA-VOA: 12x DE R$ 60" · "SOBRA DO MÊS: R$ 50"
-
-```
-Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
-
-Character: Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles.
-
-Scene: a cozy, colorful bedroom in the afternoon. Abacatudo lies upside down on a purple bed that bends under his weight, head hanging off the edge, scrolling on his phone. The phone shows shiny golden sneakers with tiny wings and the brand name "VOA-VOA". Abacatudo flips upright, eyes turning into sparkling stars, and with a dramatic slow-motion finger he presses the buy button on the screen.
-
-Camera: close-up of the upside-down Abacatudo, then close-up of the phone, then an epic slow-motion close-up of his finger pressing the button.
-
-Dialogue:
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, with a confident smirk: "Compre agora, pague depois? Pagar é problema do Abacatudo do futuro!"
-
-Audio: bouncy comedy music, a heroic choir "aaah" during the slow-motion finger press, a phone "click".
-```
-
----
-
-## TAKE 2 — Chegou a Parcelinha
-
-**Começa:** a campainha tocando, e o Abacatudo correndo até a porta. **Termina:** o Abacatudo com o tênis novo e a Parcelinha no ombro.
-**Texto na edição:** "PARCELA 1 DE 12"
+**Começa:** o Abacatudo saindo para trabalhar de madrugada. **Termina:** a Moranguete clicando em "comprar" sem parar.
+**Texto na edição:** "5H DA MANHÃ" · "ABACATUDO: 3 EMPREGOS"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles.
-the Parcelinhas, small round fluffy bright-orange creatures the size of a tennis ball, with big cute eyes, a wide smile, tiny legs and a small yellow tag hanging from one ear.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Today he also wears a yellow construction hard hat, a big delivery backpack and an orange safety vest, all at the same time, with huge dark circles under his eyes.
 Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 
-Scene: continuing from the previous shot, the doorbell rings and Abacatudo slides across the living room in his socks and crashes into the front door. He opens a delivery box labeled "VOA-VOA" and pulls out the shiny golden winged sneakers. Then one Parcelinha pops out of the box, jumps onto his shoulder and waves at him. Abacatudo puts on the golden sneakers and hugs the Parcelinha like a puppy, while Moranguete, on the sofa, gives him a suspicious side-eye.
+Scene: dark early morning in a simple, small bedroom. Abacatudo, exhausted like a zombie, drinks coffee straight from the coffee pot and walks to the door with his hard hat, delivery backpack and safety vest. Moranguete, lying in bed under the blanket, waves goodbye with one hand while holding her phone with the other. As soon as the door closes, her eyes turn into sparkling hearts and she starts tapping the buy button on her phone at insane speed, her finger becoming a blur.
 
-Camera: wide shot of Abacatudo sliding to the door, close-up of the box opening, then a medium shot of Abacatudo hugging the Parcelinha.
+Camera: medium shot of zombie Abacatudo leaving, then a slow push-in on Moranguete, ending on an extreme close-up of her blurred tapping finger.
 
 Dialogue:
-Parcelinha's voice: tiny, squeaky, super cute high-pitched cartoon voice, native Brazilian Portuguese accent. The Parcelinha says: "Oi! Eu sou a parcela um de doze!"
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, melting: "Que fofinha! Pode ficar!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, half asleep: "Tô indo pro terceiro emprego, amor..."
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, sweetly: "Vai com Deus! Vou só dar uma olhadinha nas promoções..."
 
-Audio: doorbell "ding-dong", cardboard box ripping, a cute "boing" when the Parcelinha pops out.
+Audio: rooster crowing, a sad tired trombone for Abacatudo, then fast frantic phone tapping like a machine gun.
 ```
 
 ---
 
-## TAKE 3 — Mais uma! Mais uma!
+## TAKE 2 — "Tava na promoção!"
 
-**Começa:** o Abacatudo com a Parcelinha no ombro, no quarto. **Termina:** o quarto lotado de Parcelinhas e o Abacatudo coberto de marcas.
-**Texto na edição:** nada (as marcas aparecem nas caixas)
+**Começa:** o Abacatudo chegando em casa à noite, destruído. **Termina:** a sala lotada de caixas e de Parcelinhas.
+**Texto na edição:** "23H" · "PARCELA 1 DE 12 (× 20 COMPRAS)"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Now he wears shiny golden winged sneakers.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Today he also wears a yellow construction hard hat, a big delivery backpack and an orange safety vest, all at the same time, with huge dark circles under his eyes.
+Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 the Parcelinhas, small round fluffy bright-orange creatures the size of a tennis ball, with big cute eyes, a wide smile, tiny legs and a small yellow tag hanging from one ear.
 
-Scene: continuing in Abacatudo's bedroom, a fast funny montage: more delivery boxes fall from the ceiling one after another, labeled "BONÉTICO", "ZUMZUM" and "LOGOLOGO". Abacatudo puts on a cap, big headphones and a tiny tank top full of logos that barely fits his huge muscles, and each box releases more Parcelinhas. Dozens of Parcelinhas fill the room: eating Abacatudo's protein bars, jumping on the bed, playing his video game. Abacatudo, now covered in logos from head to toe, looks in the mirror and squints, not recognizing himself.
+Scene: night. Abacatudo, destroyed and dirty from work, opens the front door of the house and freezes: the living room is filled to the ceiling with delivery boxes labeled "MARCALINDA", "BOLSALINDA" and "LOGOLOGO". Moranguete pops out from the pile of boxes wearing five sunglasses on her head and holding three new handbags. Boxes start opening by themselves and dozens of Parcelinhas pop out, waving at Abacatudo. His hard hat slowly slides off his head.
 
-Camera: fast cuts of boxes falling, then a wide shot of the room full of Parcelinhas, ending on Abacatudo's confused face in the mirror.
+Camera: Abacatudo's point of view opening the door, then a slow dramatic zoom on his shocked face, then a wide shot of the Parcelinhas popping out.
 
 Dialogue:
-Parcelinha's voice: tiny, squeaky, super cute high-pitched cartoon voice, native Brazilian Portuguese accent. The Parcelinhas chant together: "Mais uma! Mais uma!"
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, squinting at the mirror: "Pera... quem é esse monstro estiloso?"
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, proudly: "Amor! Tava na promoção!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, in shock: "Promoção de quê?"
+Moranguete says, shrugging, smiling: "Sei lá, mas tava!"
 
-Audio: boxes thumping down, many cute "boing" sounds, crunching protein bars, chaotic happy music.
+Audio: door creaking, a dramatic "dun dun DUN", then many cute "boing" sounds as the Parcelinhas pop out.
 ```
 
 ---
 
-## TAKE 4 — "Juros, meu bem!"
+## TAKE 3 — "Eu não sou pai de parcela!"
 
-**Começa:** o Abacatudo saindo de casa, seguido pelas Parcelinhas. **Termina:** o Abacatudo encurralado por Parcelinhas gigantes.
-**Texto na edição:** "12 × R$ 60 = R$ 720" · "À VISTA ERA R$ 600" · "R$ 120 DE JUROS"
+**Começa:** o Abacatudo cercado de Parcelinhas, na sala. **Termina:** o Abacatudo olhando o prato com um feijão só.
+**Texto na edição:** nada
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Now he wears shiny golden winged sneakers, a cap "BONÉTICO", big headphones "ZUMZUM" and a tiny tank top full of "LOGOLOGO" logos that is about to rip on his huge muscles.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. He looks exhausted, with huge dark circles under his eyes.
+Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 the Parcelinhas, small round fluffy bright-orange creatures the size of a tennis ball, with big cute eyes, a wide smile, tiny legs and a small yellow tag hanging from one ear.
 
-Scene: continuing from the previous shot, Abacatudo walks down a sunny street, followed by a long line of Parcelinhas like ducklings. With every step they grow bigger and bigger, until they are as big as beanbags, then as big as cars. Their cute smiles turn into smug grins. Abacatudo turns around, sees the giant Parcelinhas towering over him and backs up against a wall.
+Scene: continuing in the same house, at the small dining table. Abacatudo sits down, starving, in front of his plate of rice and beans. Parcelinhas climb onto the table and eat his whole dinner in two seconds like piranhas, leaving only one single bean in the middle of the plate. One Parcelinha wears his slipper as a hat, another sits in his chair. In the background, Moranguete tries on new sunglasses in the mirror, one after another. A tiny Parcelinha jumps onto Abacatudo's shoulder and hugs his face lovingly.
 
-Camera: tracking shot of Abacatudo walking with the line of Parcelinhas, then a low angle looking up at the giant Parcelinhas, then Abacatudo's terrified face.
+Camera: medium shot of the table, fast cuts of the Parcelinhas eating, then a sad close-up of the single bean on the plate, then Abacatudo's face.
 
 Dialogue:
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, panicking: "Eu levanto duzentos quilos... mas não levanto essa fatura!"
+Parcelinha's voice: tiny, squeaky, super cute high-pitched cartoon voice, native Brazilian Portuguese accent. The Parcelinha says, hugging his face: "Oi, papai!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, desperate: "Eu não sou pai de parcela!"
+
+Audio: fast piranha-like chomping sounds, a tiny "plink" when the single bean is left, a sad violin.
+```
+
+---
+
+## TAKE 4 — Na casinha do Caramelo
+
+**Começa:** as Parcelinhas crescendo dentro de casa. **Termina:** o Abacatudo e o Caramelo apertados na casinha do cachorro.
+**Texto na edição:** "12 × R$ 60 = R$ 720" · "À VISTA ERA R$ 600" · "JUROS: R$ 120 POR COMPRA"
+
+```
+Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
+
+Characters:
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. He looks exhausted, with huge dark circles under his eyes.
+the Parcelinhas, small round fluffy bright-orange creatures with big eyes, tiny legs and a small yellow tag hanging from one ear; in this scene they grow from tennis-ball size to giant, as big as cars, with smug grins.
+Caramelo, a small chubby caramel-colored Brazilian mutt dog with floppy ears and very expressive eyes.
+
+Scene: continuing at night inside the house. The Parcelinhas grow bigger and bigger like inflating balloons, until they are giant and fill the bedroom. Three giant Parcelinhas lie on the bed and push Abacatudo off the bed with their butts. Cut to the backyard: the huge muscular Abacatudo is squeezed inside a tiny doghouse next to Caramelo, his legs sticking out of the door. Caramelo looks at him with deep pity and sighs, then pats him on the head with his paw.
+
+Camera: low angle of the giant Parcelinhas on the bed, then a wide shot of the doghouse in the moonlight, ending on a close-up of Caramelo's pitying face.
+
+Dialogue:
 Giant Parcelinha's voice: the same Parcelinha voice but now deep, slow and booming, like a giant, native Brazilian Portuguese accent. The giant Parcelinha says, with a smug grin: "Juros, meu bem!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, from inside the doghouse, crying: "Três empregos... e eu durmo com o Caramelo."
 
-Audio: cute footsteps that become heavy "boom boom" footsteps, a dramatic horror sting, then a comic "gulp" from Abacatudo.
+Audio: balloon-inflating sounds, a heavy "thud" when Abacatudo falls off the bed, crickets at night, Caramelo's long sad dog sigh.
 ```
 
 ---
 
-## TAKE 5 — A Moranguete chegou com a calculadora
+## TAKE 5 — O detetive da fatura
 
-**Começa:** o Abacatudo encurralado pelas Parcelinhas gigantes. **Termina:** o Abacatudo desmaiado nos braços da Moranguete, que mal aguenta o peso.
-**Texto na edição:** "12 × 60 = 720" · "SOBRA DO MÊS: R$ 50 < PARCELA: R$ 60"
+**Começa:** o Abacatudo saindo da casinha do cachorro de manhã. **Termina:** a Moranguete desmaiando em cima das caixas.
+**Texto na edição:** "20 COMPRAS × R$ 720 = R$ 14.400" · "3 EMPREGOS NÃO PAGAM"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Now he wears shiny golden winged sneakers, a cap "BONÉTICO", big headphones "ZUMZUM" and a tiny tank top full of "LOGOLOGO" logos that is about to rip on his huge muscles.
-the Parcelinhas, small round fluffy bright-orange creatures with big eyes, tiny legs and a small yellow tag hanging from one ear; right now they are giant, as big as cars, with smug grins.
-Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts. She holds a big pink calculator.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. He looks exhausted, with huge dark circles under his eyes.
+Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 
-Scene: continuing from the previous shot, Moranguete walks in calmly between Abacatudo and the giant Parcelinhas, flips her strawberry leaves like hair and types on her calculator at lightning speed, sparks flying from the keys. The giant Parcelinhas freeze, scared of her. Moranguete turns to Abacatudo and shows him the calculator. Abacatudo reads it and faints dramatically into her arms like in a soap opera; tiny Moranguete struggles to hold the giant muscular avocado, her legs shaking.
+Scene: morning, in the living room full of boxes. Abacatudo has turned a whole wall into a crazy detective board, like in a conspiracy movie: receipts and shopping bags pinned everywhere, connected with red strings, scribbled numbers and a calculator taped in the middle. He is sweaty and wild-eyed, holding a marker. Moranguete walks in sipping a smoothie, looks at the wall, does the math in her head, and faints dramatically backwards onto a pile of delivery boxes like in a soap opera.
 
-Camera: low hero shot of Moranguete walking in, close-up of her fingers typing super fast, then a medium shot of Abacatudo fainting.
+Camera: slow pan across the crazy detective wall, then a close-up of wild-eyed Abacatudo, then a slow-motion wide shot of Moranguete fainting onto the boxes.
 
 Dialogue:
-Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says: "Doze de sessenta? Setecentos e vinte, amor! E o que sobra no seu mês é cinquenta!"
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, weakly, before fainting: "Amor... a conta não fecha..."
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, like a crazy detective: "Doze de sessenta é setecentos e vinte... VEZES VINTE COMPRAS!"
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, before fainting: "Amor... a gente tá devendo um carro?"
 
-Audio: western standoff whistle when Moranguete arrives, her strawberry leaves blowing in the wind, super-fast calculator beeps, a dramatic soap-opera sting when Abacatudo faints.
+Audio: suspense detective music, a marker squeaking on the wall, a dramatic soap-opera sting and a soft "poof" when she falls on the boxes.
 ```
 
 ---
 
-## TAKE 6 — "Treino do bolso"
+## TAKE 6 — "Adeus, meu amor..."
 
-**Começa:** o Abacatudo acordando nos braços da Moranguete. **Termina:** as Parcelinhas sumindo e o cofrinho cheio.
+**Começa:** a Moranguete acordando em cima das caixas. **Termina:** o cartão cortado ao meio e as Parcelinhas sumindo.
 **Texto na edição:** "PRIMEIRO GUARDA, DEPOIS COMPRA"
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. He looks exhausted, with huge dark circles under his eyes.
+Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 the Parcelinhas, small round fluffy bright-orange creatures with big eyes, tiny legs and a small yellow tag hanging from one ear.
-Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts. She holds a big pink calculator.
 
-Scene: continuing from the previous shot, Abacatudo wakes up and Moranguete hands him a pink piggy bank. A fast, upbeat montage like a training sequence: Abacatudo takes off the logo items and puts them back in their boxes, puts coins in the piggy bank, and walks past a store window without buying. Every time a coin goes into the piggy bank, one Parcelinha shrinks and disappears with a tiny "poof". Abacatudo is back to his simple navy board shorts, and the piggy bank gets fatter and fatter.
+Scene: continuing in the living room. Moranguete hugs her shiny golden credit card against her cheek, crying rivers of cartoon tears like in a tragic movie farewell, while Abacatudo holds a pair of giant scissors. She kisses the card goodbye and he cuts it in half; the card lets out a tiny scream. Instantly, all the Parcelinhas in the house disappear one by one with little "poof" clouds. Abacatudo puts a pink piggy bank on the table, then turns to the camera with a deadpan face.
 
-Camera: fast montage cuts, ending on a close-up of the fat piggy bank and Abacatudo giving a thumbs-up to Moranguete.
+Camera: dramatic close-up of Moranguete crying with the card, slow-motion shot of the scissors cutting, then Abacatudo's deadpan look into the camera.
 
 Dialogue:
-Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says: "Primeiro guarda, depois compra."
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, enlightened: "Tipo... treino? Um pouquinho todo dia?"
-Moranguete says, proudly: "Isso! Treino do bolso!"
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, sobbing, to the credit card: "Adeus, meu amor... eu nunca vou te esquecer!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, deadpan, to the camera: "Ela tá falando com o cartão."
 
-Audio: energetic training-montage music, coin "clink" sounds, tiny "poof" sounds as the Parcelinhas disappear.
+Audio: tragic romantic violin, a giant "snip" from the scissors, a tiny scream from the card, many little "poof" sounds.
 ```
 
 ---
 
-## TAKE 7 — "Hoje não, Parcelinha!"
+## TAKE 7 — "Só uma olhadinha?"
 
-**Começa:** o Abacatudo com o cofrinho cheio, na frente da loja. **Termina:** a piscadinha do Abacatudo pra câmera.
-**Texto na edição:** "À VISTA: R$ 600" · "ECONOMIA: R$ 120" · "ANTES DE COMPRAR, FAZ A CONTA" · créditos com os nomes da equipe
+**Começa:** meses depois, a casa arrumada e o cofrinho cheio. **Termina:** o Abacatudo segurando a Moranguete, em câmera lenta.
+**Texto na edição:** "3 MESES DEPOIS" · "COFRINHO CHEIO · 1 EMPREGO SÓ" · "ANTES DE COMPRAR, FAZ A CONTA" · créditos com os nomes da equipe
 
 ```
 Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
 
 Characters:
-Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles.
-the Parcelinhas, small round fluffy bright-orange creatures with big eyes, tiny legs and a small yellow tag hanging from one ear.
-Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts. She holds a big pink calculator.
+Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon style like a Pixar movie, bright green smooth skin, a bald avocado-shaped head with a darker green bumpy top, small friendly dark eyes, thick eyebrows, a big goofy smile, huge bodybuilder chest and arms, shirtless, wearing dark navy board shorts and white sneakers with red soles. Now he looks well rested and happy, with no dark circles.
+Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
+Caramelo, a small chubby caramel-colored Brazilian mutt dog with floppy ears and very expressive eyes.
 
-Scene: months later, sunny day, in front of a shoe store with a sign that reads "VOA-VOA". Abacatudo, in his simple navy board shorts, breaks open the fat pink piggy bank and pays for the golden winged sneakers with a pile of coins. One last tiny Parcelinha peeks out from behind the counter with puppy eyes, hoping to come along. Abacatudo holds up his hand like a stop sign; the Parcelinha sighs and rolls away. Moranguete, next to him, kisses his cheek and Abacatudo winks at the camera, blushing.
+Scene: months later, a sunny, tidy living room with no boxes. Abacatudo, rested and happy, sleeps on the sofa hugging a fat pink piggy bank, with Caramelo curled up on his belly. Moranguete sits beside them, calm. Suddenly her phone lights up with a notification; her eyes slowly turn into sparkling hearts and her finger starts trembling. She stands up and sprints toward the door. Abacatudo wakes up instantly and dives in slow motion to grab her by the leg, while Caramelo bites the back of her shorts, all three frozen in the air.
 
-Camera: medium shot of Abacatudo paying, close-up of the hopeful Parcelinha, then a close-up of Abacatudo's wink to the camera.
+Camera: calm wide shot of the cozy room, close-up of the glowing phone and Moranguete's heart eyes, then an epic slow-motion shot of Abacatudo and Caramelo diving to stop her, freeze frame at the end.
 
 Dialogue:
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, smiling, with his hand up: "Hoje não, Parcelinha! Paguei à vista!"
-Parcelinha's voice: tiny, squeaky, super cute high-pitched cartoon voice, native Brazilian Portuguese accent. The Parcelinha says, disappointed: "Aaaah..."
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, innocently: "Amor... só uma olhadinha?"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo shouts in slow motion: "NÃÃÃÃO!"
 
-Audio: coins pouring on the counter, triumphant upbeat music, a sad cartoon "wah-wah" from the Parcelinha, a "ding" on Abacatudo's wink.
+Audio: calm happy music, a phone notification "ding", a record scratch, then epic slow-motion action music and a long slowed-down "NÃÃÃÃO".
 ```
