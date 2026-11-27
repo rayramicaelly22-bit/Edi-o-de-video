@@ -57,7 +57,7 @@ Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon sty
 the Parcelinhas, small round fluffy bright-orange creatures the size of a tennis ball, with big cute eyes, a wide smile, tiny legs and a small yellow tag hanging from one ear.
 Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 
-Scene: continuing from the previous shot, the doorbell rings and Abacatudo slides across the living room in his socks, crashing into the sofa to the front door. He opens a delivery box labeled "VOA-VOA" and pulls out the shiny golden winged sneakers. Then one Parcelinha pops out of the box, jumps onto his shoulder and waves at him. Abacatudo puts on the golden sneakers and hugs the Parcelinha like a puppy, while Moranguete, on the sofa, gives him a suspicious side-eye.
+Scene: continuing from the previous shot, the doorbell rings and Abacatudo slides across the living room in his socks and crashes into the front door. He opens a delivery box labeled "VOA-VOA" and pulls out the shiny golden winged sneakers. Then one Parcelinha pops out of the box, jumps onto his shoulder and waves at him. Abacatudo puts on the golden sneakers and hugs the Parcelinha like a puppy, while Moranguete, on the sofa, gives him a suspicious side-eye.
 
 Camera: wide shot of Abacatudo sliding to the door, close-up of the box opening, then a medium shot of Abacatudo hugging the Parcelinha.
 
@@ -90,7 +90,7 @@ Dialogue:
 Parcelinha's voice: tiny, squeaky, super cute high-pitched cartoon voice, native Brazilian Portuguese accent. The Parcelinhas chant together: "Mais uma! Mais uma!"
 Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo says, squinting at the mirror: "Pera... quem é esse monstro estiloso?"
 
-Audio: boxes thumping down, many cute "boing" sounds, crunching chips, chaotic happy music.
+Audio: boxes thumping down, many cute "boing" sounds, crunching protein bars, chaotic happy music.
 ```
 
 ---
@@ -133,7 +133,7 @@ Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon sty
 the Parcelinhas, small round fluffy bright-orange creatures with big eyes, tiny legs and a small yellow tag hanging from one ear; right now they are giant, as big as cars, with smug grins.
 Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts. She holds a big pink calculator.
 
-Scene: continuing from the previous shot, Moranguete walks in calmly between Abacatudo and the giant Parcelinhas, pushes up her glasses and types on her calculator at lightning speed, sparks flying from the keys. The giant Parcelinhas freeze, scared of her. Moranguete turns to Abacatudo and shows him the calculator. Abacatudo reads it and faints dramatically into her arms like in a soap opera; tiny Moranguete struggles to hold the giant muscular avocado, her legs shaking.
+Scene: continuing from the previous shot, Moranguete walks in calmly between Abacatudo and the giant Parcelinhas, flips her strawberry leaves like hair and types on her calculator at lightning speed, sparks flying from the keys. The giant Parcelinhas freeze, scared of her. Moranguete turns to Abacatudo and shows him the calculator. Abacatudo reads it and faints dramatically into her arms like in a soap opera; tiny Moranguete struggles to hold the giant muscular avocado, her legs shaking.
 
 Camera: low hero shot of Moranguete walking in, close-up of her fingers typing super fast, then a medium shot of Abacatudo fainting.
 
