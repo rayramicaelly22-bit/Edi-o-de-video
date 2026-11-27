@@ -1,0 +1,49 @@
+{
+  "_comentario": "Roteiro falado. Falantes: N = narrador, Z = Zé, S = sistema da loja. pausa = respiro depois da fala (s). Números por extenso para a voz ler certo.",
+  "cenas": [
+    {"id": "quarto", "inicio": 1.0, "fim": 1.0, "falas": [
+      {"id": "q1", "f": "N", "t": "Esse é o Zé. Dezesseis anos, um celular na mão... e zero reais na conta.", "pausa": 0.4},
+      {"id": "q2", "f": "Z", "t": "Gente... todo mundo tá com esse tênis. Todo mundo!", "pausa": 0.5},
+      {"id": "q3", "f": "S", "t": "Atenção, cliente número quatro milhões! Oferta exclusiva para você.", "pausa": 0.3},
+      {"id": "q4", "f": "Z", "t": "Exclusiva... pra mim?! Tô indo!", "pausa": 0.3}
+    ]},
+    {"id": "loja", "inicio": 1.0, "fim": 0.8, "falas": [
+      {"id": "l1", "f": "S", "t": "Bem-vindo à Logologo. Identidade não encontrada. Deseja comprar uma?", "pausa": 0.4},
+      {"id": "l2", "f": "Z", "t": "Ué, eu já tenho nome. É Zé.", "pausa": 0.3},
+      {"id": "l3", "f": "S", "t": "Zé não é marca registrada. Por favor, dirija-se ao provador.", "pausa": 1.6},
+      {"id": "l4", "f": "Z", "t": "Prazer, meu nome é... Logologo?! Peraí, esse não é o meu nome!", "pausa": 0.5},
+      {"id": "l5", "f": "N", "t": "O Drummond já avisava, no poema Eu, etiqueta: tem um nome grudado na calça que não é de batismo, nem de cartório.", "pausa": 0.3}
+    ]},
+    {"id": "combo", "inicio": 0.6, "fim": 1.2, "falas": [
+      {"id": "c1", "f": "Z", "t": "Boné! Óculos! Fone! Relógio! Mochila! Tênis! Combo!", "pausa": 0.6},
+      {"id": "c2", "f": "N", "t": "Na matemática, isso vira uma soma: o Zé é igual a uma pessoa, mais a soma de todas as marcas.", "pausa": 0.4},
+      {"id": "c3", "f": "N", "t": "E repara no gráfico: quanto mais marca entra, menos Zé sobra.", "pausa": 0.3}
+    ]},
+    {"id": "outdoor", "inicio": 0.6, "fim": 1.0, "falas": [
+      {"id": "o1", "f": "N", "t": "Pensa num outdoor. A marca paga pra ele fazer propaganda.", "pausa": 0.4},
+      {"id": "o2", "f": "N", "t": "Agora olha o Zé. Ele também faz propaganda... só que quem paga é ele.", "pausa": 0.5},
+      {"id": "o3", "f": "Z", "t": "Camiseta básica: quarenta reais. A mesma camiseta, com a logo: duzentos.", "pausa": 0.4},
+      {"id": "o4", "f": "N", "t": "Duzentos menos quarenta: cento e sessenta reais só pelo desenho. Isso é quatro vezes o preço da camiseta. Quatrocentos por cento a mais!", "pausa": 0.4},
+      {"id": "o5", "f": "Z", "t": "Então eu sou um outdoor... e ainda pago o aluguel?!", "pausa": 0.3}
+    ]},
+    {"id": "black", "inicio": 0.6, "fim": 1.0, "falas": [
+      {"id": "b1", "f": "S", "t": "Black Friday! Cinquenta por cento de desconto!", "pausa": 0.4},
+      {"id": "b2", "f": "N", "t": "Em outubro, custava cem. Em novembro, subiu pra duzentos. Metade de duzentos... cem. Desconto de verdade: zero.", "pausa": 0.5},
+      {"id": "b3", "f": "S", "t": "Ou em doze vezes de vinte e nove e noventa. Sem juros!", "pausa": 0.4},
+      {"id": "b4", "f": "N", "t": "Doze vezes vinte e nove e noventa dá trezentos e cinquenta e oito e oitenta. À vista, era duzentos e noventa e nove. São vinte por cento a mais. Sem juros, né?", "pausa": 0.6},
+      {"id": "b5", "f": "N", "t": "E o tênis de seiscentos reais? Ganhando dez reais por hora, são sessenta horas de trabalho.", "pausa": 0.4},
+      {"id": "b6", "f": "Z", "t": "Sete dias e meio de trabalho... pra pisar em cima?!", "pausa": 0.3}
+    ]},
+    {"id": "coisa", "inicio": 2.2, "fim": 1.2, "falas": [
+      {"id": "k1", "f": "S", "t": "Produto Zé, versão dezesseis anos. Preço: duzentos e noventa e nove e noventa e nove.", "pausa": 0.8},
+      {"id": "k2", "f": "N", "t": "É o que o poema diz no final: meu nome novo é coisa. Eu sou a coisa, coisamente.", "pausa": 0.3}
+    ]},
+    {"id": "virada", "inicio": 1.6, "fim": 1.0, "falas": [
+      {"id": "v1", "f": "S", "t": "Erro. Produto não encontrado. Isso é... uma pessoa.", "pausa": 0.8},
+      {"id": "v2", "f": "Z", "t": "Meu nome é Zé. De batismo... e de cartório!", "pausa": 0.5},
+      {"id": "v3", "f": "N", "t": "Moda pode ser divertida. Só faz a conta antes: eu preciso disso? Quantas horas de trabalho isso custa? Tô pagando pela coisa, ou pela logo?", "pausa": 0.5},
+      {"id": "v4", "f": "Z", "t": "Partiu ser eu mesmo. Sai de graça, e sem parcela.", "pausa": 0.3}
+    ]},
+    {"id": "creditos", "inicio": 7.0, "fim": 0.0, "falas": []}
+  ]
+}
