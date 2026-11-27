@@ -317,7 +317,7 @@ Audio: sneaky pizzicato "spy" music, a phone notification "ding", tiptoe sound e
 
 ---
 
-## TAKE 13 — "Só uma olhadinha?"
+## TAKE 13 — "NÃO, MULHER!"
 
 **Começa:** a Moranguete chegando na sala, com o celular escondido. **Termina:** o Abacatudo segurando a Moranguete, em câmera lenta.
 **Texto na edição:** "ANTES DE COMPRAR, FAZ A CONTA" · créditos com os nomes da equipe
@@ -336,7 +336,7 @@ Camera: calm wide shot of the cozy room, close-up of the glowing phone and Moran
 
 Dialogue:
 Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete says, innocently: "Amor... só uma olhadinha?"
-Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo shouts in slow motion: "NÃÃÃÃO!"
+Abacatudo's voice: deep, booming, goofy and good-hearted Brazilian man, gym-bro energy, native Brazilian Portuguese accent. Abacatudo shouts in slow motion, desperate: "NÃO, MULHEEER!"
 
-Audio: calm happy music, a phone notification "ding", a record scratch, then epic slow-motion action music and a long slowed-down "NÃÃÃÃO".
+Audio: calm happy music, a phone notification "ding", a record scratch, then epic slow-motion action music and a long slowed-down "NÃO, MULHEEER!".
 ```
