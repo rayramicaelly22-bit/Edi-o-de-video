@@ -6,7 +6,7 @@ O Abacatudo trabalha em três empregos e não tem nada. A Moranguete "só vai da
 
 **Temas:** consumismo e compra por impulso, parcelamento e juros, gastar mais do que se ganha, guardar antes de comprar.
 
-12 takes de 8 s (cerca de 1min36), horizontal 16:9.
+13 takes de 8 s (cerca de 1min44), horizontal 16:9.
 
 ## Como usar
 
@@ -295,9 +295,31 @@ Audio: happy, groovy music, broom swishing, a coin "clink" in the piggy bank, a 
 
 ---
 
-## TAKE 12 — "Só uma olhadinha?"
+## TAKE 12 — "Só uma olhadinha na Shein"
 
-**Começa:** o Abacatudo cochilando no sofá com o cofrinho. **Termina:** o Abacatudo segurando a Moranguete, em câmera lenta.
+**Começa:** a Moranguete sozinha na cozinha, com o celular. **Termina:** ela andando na ponta dos pés em direção à sala.
+**Texto na edição:** nada
+
+```
+Style: 3D animated comedy, Pixar-like, bright saturated colors (hot pink, sunny yellow, turquoise, orange), soft cinematic lighting, 16:9. All dialogue is spoken in Brazilian Portuguese. No subtitles, no captions. The only on-screen text allowed is the invented brand names written on signs, boxes and tags, in big bold capital letters.
+
+Character: Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
+
+Scene: continuing in the same sunny, tidy house, in the kitchen. Moranguete is alone, hiding behind the kitchen door, peeking into the living room where Abacatudo is resting. She holds her phone close to her face; its screen glows on her face, showing a shopping app full of clothes and a cart icon (no logos). She looks left and right suspiciously, rubs her hands together like a cartoon villain with a mischievous smile, then whispers to the camera. At the end she tiptoes toward the living room with the phone hidden behind her back.
+
+Camera: medium shot of Moranguete peeking from behind the door, then a close-up of her mischievous face lit by the phone as she whispers to the camera, ending on a wide shot of her tiptoeing away.
+
+Dialogue:
+Moranguete's voice: sweet but sharp, sassy and witty young Brazilian woman, native Brazilian Portuguese accent. Moranguete whispers to the camera, mischievous: "Vou pedir pra ele pra mim dar só uma olhadinha na Shein..."
+
+Audio: sneaky pizzicato "spy" music, a phone notification "ding", tiptoe sound effects.
+```
+
+---
+
+## TAKE 13 — "Só uma olhadinha?"
+
+**Começa:** a Moranguete chegando na sala, com o celular escondido. **Termina:** o Abacatudo segurando a Moranguete, em câmera lenta.
 **Texto na edição:** "ANTES DE COMPRAR, FAZ A CONTA" · créditos com os nomes da equipe
 
 ```
@@ -308,7 +330,7 @@ Abacatudo, a giant muscular anthropomorphic avocado man, 3D animated cartoon sty
 Moranguete, an anthropomorphic strawberry woman, 3D animated cartoon style like a Pixar movie, glossy bright-red skin covered with tiny yellow strawberry seeds, a crown of green strawberry leaves on top of her head, big brown eyes with long lashes, red lips, slim build, wearing a white crop top and blue denim shorts.
 Caramelo, a small chubby caramel-colored Brazilian mutt dog with floppy ears and very expressive eyes.
 
-Scene: continuing from the previous shot, in the sunny, tidy living room. Abacatudo, rested and happy, falls asleep on the sofa hugging a fat pink piggy bank, with Caramelo curled up on his belly. Moranguete sits beside them, calm. Suddenly her phone lights up with a notification; her eyes slowly turn into sparkling hearts and her finger starts trembling. She stands up and sprints toward the door. Abacatudo wakes up instantly and dives in slow motion to grab her by the leg, while Caramelo bites the back of her shorts, all three frozen in the air.
+Scene: continuing from the previous shot, in the sunny, tidy living room. Abacatudo, rested and happy, falls asleep on the sofa hugging a fat pink piggy bank, with Caramelo curled up on his belly. Moranguete walks in and sits beside them, pretending to be calm. Suddenly her phone lights up with a notification; her eyes slowly turn into sparkling hearts and her finger starts trembling. She stands up and sprints toward the door. Abacatudo wakes up instantly and dives in slow motion to grab her by the leg, while Caramelo bites the back of her shorts, all three frozen in the air.
 
 Camera: calm wide shot of the cozy room, close-up of the glowing phone and Moranguete's heart eyes, then an epic slow-motion shot of Abacatudo and Caramelo diving to stop her, freeze frame at the end.
 
