@@ -1,0 +1,39 @@
+{
+  "_comentario": "Roteiro do vídeo 2. 'fala' = narração de cada segmento; o segmento 0 de cada passo narra o título, os seguintes narram os tópicos na ordem. 'topicos' = texto que aparece na tela.",
+  "cenas": [
+    {
+      "id": "intro",
+      "titulo": "Cobrança indevida no celular: o que fazer?",
+      "fala": ["Cobrança indevida no celular? Veja o que fazer, em cinco passos."]
+    },
+    {
+      "id": "p1", "num": 1, "titulo": "Conferir a fatura",
+      "topicos": ["Ver a conta detalhada", "Identificar a taxa ou serviço não contratado", "Guardar a fatura"],
+      "fala": ["Passo um: confira a fatura.", "Veja a conta detalhada.", "Identifique a taxa ou o serviço que você não contratou.", "E guarde a fatura."]
+    },
+    {
+      "id": "p2", "num": 2, "titulo": "Ligar para a operadora",
+      "topicos": ["Ligar para o SAC", "Contestar a cobrança e pedir o estorno", "Guardar o protocolo, data e hora"],
+      "fala": ["Passo dois: ligue para a operadora.", "Ligue para o SAC.", "Conteste a cobrança e peça o estorno.", "Guarde o protocolo, a data e a hora da ligação."]
+    },
+    {
+      "id": "p3", "num": 3, "titulo": "Anatel ou consumidor.gov",
+      "topicos": ["Sem solução em até 10 dias", "Abrir reclamação com o protocolo", "No consumidor.gov.br ou na Anatel"],
+      "fala": ["Passo três: Anatel ou consumidor ponto gov.", "Se não tiver solução em até dez dias,", "abra uma reclamação com o número do protocolo,", "no site consumidor ponto gov ponto br, ou na Anatel."]
+    },
+    {
+      "id": "p4", "num": 4, "titulo": "Recorrer ao Procon",
+      "topicos": ["Se o problema continuar", "Levar faturas, documentos e protocolos", "Mediação oficial gratuita"],
+      "fala": ["Passo quatro: recorra ao Procon.", "Se o problema continuar,", "leve as faturas, os documentos e os protocolos.", "O Procon faz uma mediação oficial e gratuita."]
+    },
+    {
+      "id": "p5", "num": 5, "titulo": "Juizado Especial (JEC)",
+      "topicos": ["Para casos não resolvidos", "Direito ao dobro do valor pago (Art. 42 CDC)", "Pequenas causas, sem advogado"],
+      "fala": ["Passo cinco: Juizado Especial Cível.", "Para os casos que não foram resolvidos.", "Você tem direito ao dobro do valor pago, pelo artigo quarenta e dois do Código de Defesa do Consumidor.", "São as pequenas causas, sem precisar de advogado."]
+    },
+    {
+      "id": "fim", "titulo": "Resumindo",
+      "fala": ["Resumindo: fatura, operadora, Anatel, Procon e Juizado. Salve este vídeo e compartilhe com quem precisa."]
+    }
+  ]
+}
