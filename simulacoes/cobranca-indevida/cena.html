@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+  :root { --bordo:#6D1F2F; --off:#F6F1E7; --tinta:#2a1418; --verde:#2E7D4F; --verm:#C0392B; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  html,body { width:1080px; height:1920px; overflow:hidden; background:var(--off);
+    font-family:"Liberation Sans", Arial, "Noto Color Emoji", sans-serif; color:var(--tinta); }
+  #palco { position:absolute; inset:0; overflow:hidden; }
+  .faixa { position:absolute; left:0; right:0; top:0; height:14px; background:var(--bordo); }
+  .faixa.b { top:auto; bottom:0; }
+
+  .cena { position:absolute; inset:0; opacity:0; }
+
+  /* Cabeçalho de etapa */
+  .etiqueta { position:absolute; left:90px; top:150px; background:var(--bordo); color:var(--off);
+    font-weight:700; font-size:46px; letter-spacing:4px; padding:18px 34px; border-radius:18px; }
+  .texto-etapa { position:absolute; left:90px; right:90px; top:270px; font-weight:700; font-size:62px;
+    line-height:1.18; color:var(--bordo); }
+
+  /* Celular */
+  .cel { position:absolute; left:50%; top:620px; width:560px; height:1000px; margin-left:-280px;
+    background:#1d1d1f; border-radius:70px; padding:26px; box-shadow:0 30px 60px rgba(109,31,47,.25); }
+  .tela { width:100%; height:100%; background:#fff; border-radius:48px; overflow:hidden; position:relative; }
+  .topo { height:150px; background:var(--bordo); color:var(--off); display:flex; align-items:flex-end;
+    padding:0 36px 26px; font-size:40px; font-weight:700; }
+  .conteudo { padding:30px; }
+
+  .linha { display:flex; justify-content:space-between; font-size:32px; padding:22px 10px;
+    border-bottom:2px solid #eee; }
+  .linha.ruim { background:#fde7e5; color:var(--verm); font-weight:700; border-radius:14px; border:3px solid var(--verm); }
+
+  .bolha { max-width:84%; font-size:30px; line-height:1.3; padding:20px 24px; border-radius:26px; margin:16px 0; }
+  .bolha.eu { margin-left:auto; background:var(--bordo); color:var(--off); border-bottom-right-radius:6px; }
+  .bolha.ela { background:#eee6da; border-bottom-left-radius:6px; }
+  .quem { font-size:22px; font-weight:700; color:#8a6b70; margin-top:6px; }
+
+  .botao { margin:30px 10px 0; background:var(--bordo); color:var(--off); text-align:center; font-weight:700;
+    font-size:36px; padding:28px; border-radius:22px; position:relative; }
+  .ok { color:var(--verde); font-weight:700; }
+  .selo { position:absolute; left:50%; top:50%; transform:translate(-50%,-50%) rotate(-10deg);
+    border:8px solid var(--verm); color:var(--verm); font-weight:700; font-size:54px; padding:20px 34px;
+    border-radius:20px; background:rgba(255,255,255,.93); text-align:center; white-space:nowrap; }
+  .toque { position:absolute; width:90px; height:90px; border-radius:50%; background:rgba(246,241,231,.85);
+    border:5px solid #fff; left:50%; top:50%; margin:-45px 0 0 -45px; opacity:0; }
+
+  .avatar { width:200px; height:200px; border-radius:50%; background:var(--bordo); color:var(--off); margin:70px auto 24px;
+    display:flex; align-items:center; justify-content:center; font-size:100px; }
+  .centro { text-align:center; }
+
+  .chip { position:absolute; left:50%; width:640px; margin-left:-320px; padding:50px 30px; border-radius:30px;
+    text-align:center; font-weight:700; font-size:50px; }
+  .relogio { font-size:120px; display:inline-block; }
+
+  .titulo-intro { position:absolute; left:90px; right:90px; top:170px; font-weight:700; font-size:78px; line-height:1.12; color:var(--bordo); }
+  .sub-intro { position:absolute; left:90px; right:90px; top:470px; font-size:42px; color:#7a5a60; }
+
+  .lista { position:absolute; left:80px; right:80px; top:430px; }
+  .item { display:flex; align-items:center; gap:30px; background:#fff; border-radius:24px; padding:26px 30px; margin-bottom:26px;
+    box-shadow:0 8px 20px rgba(109,31,47,.10); font-size:36px; font-weight:700; line-height:1.2; }
+  .num { flex:none; width:90px; height:90px; border-radius:18px; background:var(--bordo); color:var(--off);
+    display:flex; align-items:center; justify-content:center; font-size:40px; }
+</style>
+</head>
+<body>
+<div id="palco">
+  <div class="faixa"></div><div class="faixa b"></div>
+
+  <!-- INTRO -->
+  <section class="cena" data-ini="0" data-fim="4.5">
+    <div class="titulo-intro" data-in="0.1">Veio cobrança indevida na sua conta de celular?</div>
+    <div class="sub-intro" data-in="0.6">Simulação: o passo a passo do que fazer</div>
+    <div class="cel" data-in="0.3"><div class="tela">
+      <div class="topo">📄 Fatura do celular</div>
+      <div class="conteudo">
+        <div class="linha" data-in="0.8"><span>Plano mensal</span><span class="ok">✓</span></div>
+        <div class="linha" data-in="1.0"><span>Internet</span><span class="ok">✓</span></div>
+        <div class="linha" data-in="1.2"><span>Ligações</span><span class="ok">✓</span></div>
+        <div class="linha ruim" data-in="1.8" data-tremer="2.0"><span>Serviço não contratado</span><span>?!</span></div>
+        <div class="centro" data-in="2.6" style="font-size:90px;margin-top:60px">😱</div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ETAPA 01 -->
+  <section class="cena" data-ini="4.5" data-fim="11">
+    <div class="etiqueta" data-in="0.1">ETAPA 01</div>
+    <div class="texto-etapa" data-in="0.3">Entrar em contato com a telefonia para contestar a cobrança</div>
+    <div class="cel" data-in="0.5"><div class="tela">
+      <div class="topo">📞 Telefonia</div>
+      <div class="conteudo">
+        <div class="centro" style="font-size:30px;color:#8a6b70">Em chamada <span id="cron">00:00</span></div>
+        <div class="bolha eu" data-in="1.2">Não contratei esse serviço. Quero contestar a cobrança.</div>
+        <div class="quem" data-in="2.6">Atendente</div>
+        <div class="bolha ela" data-in="2.6">Certo! Vou registrar sua contestação.</div>
+        <div class="bolha eu" data-in="4.0">Pode me passar o número do protocolo?</div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ETAPA 02 -->
+  <section class="cena" data-ini="11" data-fim="17.5">
+    <div class="etiqueta" data-in="0.1">ETAPA 02</div>
+    <div class="texto-etapa" data-in="0.3">Contestar a compra no banco onde foi feita a cobrança</div>
+    <div class="cel" data-in="0.5"><div class="tela">
+      <div class="topo">🏦 Meu banco</div>
+      <div class="conteudo">
+        <div style="font-size:28px;color:#8a6b70;margin:6px 10px 10px">Últimas compras no cartão</div>
+        <div class="linha"><span>Mercado</span><span class="ok">✓</span></div>
+        <div class="linha ruim" data-in="1.0"><span>Telefonia (cobrança)</span><span>⚠️</span></div>
+        <div class="linha"><span>Farmácia</span><span class="ok">✓</span></div>
+        <div class="botao" data-in="1.8">Contestar compra<div class="toque" data-toque="2.8"></div></div>
+        <div class="centro ok" data-in="3.6" style="font-size:38px;margin-top:50px">✓ Contestação aberta</div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ETAPA 03 -->
+  <section class="cena" data-ini="17.5" data-fim="24">
+    <div class="etiqueta" data-in="0.1">ETAPA 03</div>
+    <div class="texto-etapa" data-in="0.3">Se a telefonia não resolver, entrar em contato com o especialista do banco</div>
+    <div class="cel" data-in="0.5"><div class="tela">
+      <div class="topo">💬 Especialista do banco</div>
+      <div class="conteudo">
+        <div class="quem" data-in="2.4">Especialista</div>
+        <div class="bolha ela" data-in="2.4">Olá! Sou especialista do banco. Como posso ajudar?</div>
+        <div class="bolha eu" data-in="3.6">A telefonia não resolveu minha cobrança indevida.</div>
+        <div class="bolha ela" data-in="4.8">Vou analisar o seu caso.</div>
+      </div>
+      <div class="selo" data-carimbo="0.9" data-sai="2.2">TELEFONIA<br>NÃO RESOLVEU ✕</div>
+    </div></div>
+  </section>
+
+  <!-- ETAPA 04 -->
+  <section class="cena" data-ini="24" data-fim="30.5">
+    <div class="etiqueta" data-in="0.1">ETAPA 04</div>
+    <div class="texto-etapa" data-in="0.3">Enviar provas, se tiver, e aguardar retorno</div>
+    <div class="cel" data-in="0.5"><div class="tela">
+      <div class="topo">📎 Enviar provas</div>
+      <div class="conteudo">
+        <div class="linha" data-in="1.0"><span>🧾 Fatura com a cobrança</span><span class="ok">✓</span></div>
+        <div class="linha" data-in="1.4"><span>🔢 Protocolo</span><span class="ok">✓</span></div>
+        <div class="linha" data-in="1.8"><span>📱 Prints da conversa</span><span class="ok">✓</span></div>
+        <div class="botao" data-in="2.2">Enviar<div class="toque" data-toque="2.9"></div></div>
+        <div class="centro" data-in="3.5" style="margin-top:50px">
+          <span class="relogio" id="ampulheta">⏳</span>
+          <div style="font-size:36px;font-weight:700;color:var(--bordo);margin-top:10px">Aguardando retorno<span id="pontos"></span></div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- ETAPA 05 -->
+  <section class="cena" data-ini="30.5" data-fim="37">
+    <div class="etiqueta" data-in="0.1">ETAPA 05</div>
+    <div class="texto-etapa" data-in="0.3">Trocar a telefonia por outra de confiança</div>
+    <div class="chip" id="velha" style="top:820px;background:#eee6da;color:#7a5a60;border:4px dashed #b9a3a7">📶 Telefonia antiga<div style="font-size:64px;color:var(--verm)">✕</div></div>
+    <div class="chip" id="nova" style="top:1180px;background:var(--bordo);color:var(--off)">📶 Nova telefonia<br>de confiança<div style="font-size:64px">✓</div></div>
+    <div class="centro" data-in="4.0" style="position:absolute;left:0;right:0;top:1330px;font-size:110px">🤝</div>
+  </section>
+
+  <!-- RESUMO -->
+  <section class="cena" data-ini="37" data-fim="43">
+    <div class="titulo-intro" data-in="0.1" style="font-size:70px">Resumindo:</div>
+    <div class="lista">
+      <div class="item" data-in="0.4"><div class="num">01</div>Contatar a telefonia e contestar a cobrança</div>
+      <div class="item" data-in="0.7"><div class="num">02</div>Contestar a compra no banco</div>
+      <div class="item" data-in="1.0"><div class="num">03</div>Sem solução? Falar com o especialista do banco</div>
+      <div class="item" data-in="1.3"><div class="num">04</div>Enviar provas, se tiver, e aguardar retorno</div>
+      <div class="item" data-in="1.6"><div class="num">05</div>Trocar por uma telefonia de confiança</div>
+    </div>
+    <div class="centro" data-in="2.4" style="position:absolute;left:0;right:0;top:1440px;font-size:44px;font-weight:700;color:var(--bordo)">Salve para não esquecer 📌</div>
+  </section>
+</div>
+
+<script>
+const DUR = 43;
+const clamp = (x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease = x => 1 - Math.pow(1-clamp(x),3);
+// mola simples: passa um pouco do alvo e volta
+const mola = x => { x = clamp(x); return 1 - Math.exp(-6*x)*Math.cos(9*x); };
+const cenas = [...document.querySelectorAll('.cena')];
+
+function render(t){
+  for (const c of cenas){
+    const ini = +c.dataset.ini, fim = +c.dataset.fim;
+    const local = t - ini;
+    const vis = local >= -0.01 && t < fim;
+    // fade de entrada/saída de cena de 0,35 s
+    const op = vis ? (ini===0 ? 1 : Math.min(ease(local/0.35), ease((fim - t)/0.35))) : 0;
+    c.style.opacity = op;
+    c.style.display = vis ? 'block' : 'none';
+    if (!vis) continue;
+
+    c.querySelectorAll('[data-in]').forEach(el=>{
+      const p = (local - (+el.dataset.in))/0.45;
+      el.style.opacity = ease(p);
+            el.style.transform = `translateY(${(1-mola(p))*40}px)`;
+    });
+    c.querySelectorAll('[data-tremer]').forEach(el=>{
+      const p = local - (+el.dataset.tremer);
+      const dx = (p>0 && p<0.8) ? Math.sin(p*60)*10*(1-p/0.8) : 0;
+      el.style.transform += ` translateX(${dx}px)`;
+    });
+    c.querySelectorAll('[data-toque]').forEach(el=>{
+      const p = (local - (+el.dataset.toque))/0.6;
+      el.style.opacity = (p>0 && p<1) ? (1-p) : 0;
+      el.style.transform = `scale(${0.5 + ease(p)*1.4})`;
+    });
+    c.querySelectorAll('[data-carimbo]').forEach(el=>{
+      const p = (local - (+el.dataset.carimbo))/0.3;
+      const s = (local - (+el.dataset.sai))/0.4;
+      el.style.opacity = clamp(p) * (1 - clamp(s));
+      const esc = 2.2 - 1.2*ease(p);
+      el.style.transform = `translate(-50%,-50%) rotate(-10deg) scale(${esc})`;
+    });
+  }
+  // cronômetro da ligação (etapa 01)
+  const lig = Math.max(0, t - 5.0);
+  document.getElementById('cron').textContent = '00:' + String(Math.floor(lig)).padStart(2,'0');
+  // ampulheta e pontinhos (etapa 04)
+  const ag = t - 27.5;
+  document.getElementById('ampulheta').style.transform = `rotate(${ag>0 ? Math.floor(ag/0.8)*180 + 180*ease((ag%0.8)/0.4) : 0}deg)`;
+  document.getElementById('pontos').textContent = ag>0 ? '.'.repeat(Math.floor(ag*3)%4) : '';
+  // troca de telefonia (etapa 05)
+  const l5 = t - 30.5;
+  const velha = document.getElementById('velha'), nova = document.getElementById('nova');
+  velha.style.opacity = ease((l5-0.6)/0.4) * (1 - ease((l5-2.2)/0.6));
+  velha.style.transform = `translateX(${-ease((l5-2.2)/0.7)*700}px) rotate(${-ease((l5-2.2)/0.7)*15}deg)`;
+  const pn = (l5-2.6)/0.6;
+  nova.style.opacity = ease(pn);
+  nova.style.transform = `translate(${(1-mola(pn))*700}px, ${-ease((l5-3.3)/0.6)*360}px)`;
+}
+window.render = render; window.DUR = DUR;
+render(0);
+</script>
+</body>
+</html>
