@@ -164,3 +164,11 @@ Valores de partida. Ajuste ao texto, mas mantenha as zonas.
 - [ ] A frase de apoio puxa o arraste?
 - [ ] Microtexto nos cantos, sem cobrir rosto nem produto?
 - [ ] Nenhuma palavra proibida (descubra, transforme, jornada, diva, arrase, imperdível…) e nenhum fato inventado?
+
+## Carrossel inteiro no modelo 4 (aprovado em 30/12/2026)
+
+Exemplo completo em `exemplos/carrossel-receita-legging-cansada.html` (4 páginas: capa, sinais 1-2, sinais 3-4, CTA). As imagens não vêm no repositório; gere de novo com `pecas_pop.py`.
+- **Capa:** tem uma **bolha de fala** saindo do personagem, com a fala famosa do filme ("eu nunca vou / te abandonar."): fundo bege-claro, borda preta de 3px, sombra dura e rabinho apontando pra boca.
+- **Páginas internas:** número enorme dourado ("01"), título pesado em 3 linhas e uma caixa escura com a frase engraçada. Os blocos alternam esquerda e direita, cada um com uma figurinha diferente.
+- **CTA:** pergunta pesada, frase em Pinyon dourada, a peça como adesivo cercada de estrelas bordadas, a caixa "vem provar na loja" e o endereço.
+- **Canva:** suba cada página como imagem de página inteira (1080x1350) no design, substituindo os elementos antigos.
