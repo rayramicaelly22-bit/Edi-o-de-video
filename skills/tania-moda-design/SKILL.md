@@ -62,7 +62,7 @@ Todos estão prontos em `templates/base.css` e `templates/simbolos.html`.
 | Capa de destaque | 1080x1920 | Fundo preto, cursiva bege em cima e reta dourada com brilho (`.reta.ouro`) embaixo, centralizadas em y ~1000. Ex.: *Nossa* / **REINAUGURAÇÃO**, *Nossas* / **CLIENTES**, *Seus* / **FEEDBACKS**, *Formas de* / **PAGAMENTO**. Sem ícone. Confira dentro de um círculo. |
 
 **Carrossel:**
-- **Capa:** título duplo, recorte e cantos.
+- **Capa:** no estilo "Capa com referência pop" do `referencias/CATALOGO.md`: título grande (reta + palavra cursiva), uma imagem-gancho de filme, personagem ou meme, moldura de colagem e etiqueta-retângulo com a frase de apoio. Antes de montar, proponha 2 ou 3 ganchos e peça as imagens que não achar no Canva.
 - **Slides de dentro:** barra de abas, título reto com asterisco, texto e bloco.
 - **Fechamento:** título duplo, cartão branco e marca-texto com a chamada.
 

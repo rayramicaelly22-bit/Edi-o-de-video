@@ -13,3 +13,9 @@
 11. **Cartão grande no meio, por cima da foto:** reprovado. Cartões são pequenos e ficam nos cantos.
 12. **Destaque:** fundo preto, com o desenho no dourado. Ícone de traço foi reprovado. Depois ela pediu as capas com texto nas duas fontes.
 13. **Pino vermelho que ela mandou:** recolorir para o dourado da marca, mantendo o volume 3D. Avise que dá para voltar ao vermelho.
+14. **"Usou a mesma foto da pessoa em todos."** Cada peça leva uma foto diferente. Se faltar, peça mais fotos.
+15. **Etiqueta arredondada tipo pílula e setinha colada nela:** reprovadas, "dá pra ver que é design de IA". Use etiqueta quadrada de papel/recorte com sombra, das que o Canva tem.
+16. **"Coloca sempre a mesma fonte."** Só Poppins (Canva `YAFdJjbTu24,1`) e Pinyon Script (Canva `YACgEQzTJgs,1`), em todas as peças.
+17. **Recorte cortado no meio da perna:** reprovado. Foto maior e encostada na borda de baixo da arte, para o corte sumir.
+18. **"Corrida no sol" com jaqueta de manga longa:** não faz sentido. Pense no uso real da peça antes de escrever (jaqueta = academia ou corrida matinal).
+19. **Capas "bonitas, mas simples".** Para capa de carrossel, siga o estilo das referências de 30/12/2026 (ver `CATALOGO.md`, "Capa com referência pop").
