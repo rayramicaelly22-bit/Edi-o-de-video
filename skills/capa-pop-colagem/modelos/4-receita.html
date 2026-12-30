@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:400;src:url({{FONTES}}/Poppins-400.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url({{FONTES}}/Poppins-600.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url({{FONTES}}/Poppins-700.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url({{FONTES}}/Poppins-800.woff2)}
+@font-face{font-family:Pinyon;src:url({{FONTES}}/PinyonScript-400.woff2)}
+body{margin:0}
+.peca{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Poppins;color:#111010}
+.abs{position:absolute}
+.sombra{filter:drop-shadow(0 12px 16px rgba(17,16,16,.35))}
+.grao{position:absolute;inset:0;background:url({{TEXTURAS}}/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none;z-index:50}
+.micro{position:absolute;font-size:20px;font-weight:600;letter-spacing:1px}
+.caixa{display:inline-block;background:#111010;color:#f3eee5;padding:2px 16px 6px;line-height:1}
+.cantos>i{position:absolute;width:14px;height:14px;background:#c5a059}
+</style></head><body>
+<!-- CHAVES: TITULO (2 linhas com <br>), OVAL (png de pecas_pop oval, horizontal), FIGURINHA_1, FIGURINHA_2 (png com contorno), ETIQUETA (entre parênteses), CANTO_SE, CANTO_SD -->
+<div class="peca" id="4-receita" style="background:#eee6d6 url({{TEXTURAS}}/papel-estrelas.jpg) center/cover">
+  <div class="micro" style="left:60px;top:48px;font-weight:400;font-size:26px;letter-spacing:0">{{CANTO_SE}}</div><div class="micro" style="right:60px;top:48px;font-weight:400;font-size:26px;letter-spacing:0">{{CANTO_SD}}</div>
+  <div class="micro" style="left:60px;bottom:44px;font-weight:400;font-size:26px;letter-spacing:0">{{CANTO_SE}}</div><div class="micro" style="right:60px;bottom:44px;font-weight:400;font-size:26px;letter-spacing:0">{{CANTO_SD}}</div>
+  <div class="abs" style="left:0;top:180px;width:1080px;text-align:center;font-weight:800;font-size:120px;line-height:.88;letter-spacing:-8px;color:#2b2927;z-index:3">{{TITULO}}</div>
+  <img class="abs sombra" src="{{OVAL}}" style="left:50%;top:420px;width:900px;transform:translateX(-50%);z-index:2">
+  <img class="abs sombra" src="{{FIGURINHA_1}}" style="left:30px;top:470px;width:170px;transform:rotate(-12deg);z-index:6">
+  <img class="abs sombra" src="{{FIGURINHA_2}}" style="left:850px;top:930px;width:170px;transform:rotate(10deg);z-index:7">
+  <svg class="abs" width="0" height="0"><defs><filter id="bord"><feTurbulence baseFrequency="1.4" numOctaves="2" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.6"/></filter></defs></svg>
+  <svg class="abs" width="150" height="150" viewBox="0 0 24 24" style="left:790px;top:430px;transform:rotate(-14deg);z-index:6;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#c5a059" stroke="#8a6d35" stroke-width=".5" filter="url(#bord)"/><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="none" stroke="#f3e2b8" stroke-width=".35" stroke-dasharray=".6 .5" transform="translate(2.4 2.3) scale(.8)"/></svg>
+  <svg class="abs" width="120" height="120" viewBox="0 0 24 24" style="left:880px;top:560px;transform:rotate(12deg);z-index:6;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#c5a059" stroke="#8a6d35" stroke-width=".5" filter="url(#bord)"/><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="none" stroke="#f3e2b8" stroke-width=".35" stroke-dasharray=".6 .5" transform="translate(2.4 2.3) scale(.8)"/></svg>
+  <svg class="abs" width="110" height="110" viewBox="0 0 24 24" style="left:820px;top:690px;transform:rotate(-4deg);z-index:6;filter:drop-shadow(0 6px 8px rgba(0,0,0,.35))"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#c5a059" stroke="#8a6d35" stroke-width=".5" filter="url(#bord)"/><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="none" stroke="#f3e2b8" stroke-width=".35" stroke-dasharray=".6 .5" transform="translate(2.4 2.3) scale(.8)"/></svg>
+  <div class="abs" style="left:0;width:1080px;top:1010px;text-align:center;z-index:8"><span class="caixa" style="font-size:54px;font-weight:400;line-height:1.05;padding:8px 22px 12px;background:#2b2927;letter-spacing:-1px">{{ETIQUETA}}</span></div>
+  <div class="grao"></div>
+</div></body></html>

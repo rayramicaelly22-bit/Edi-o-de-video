@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:400;src:url({{FONTES}}/Poppins-400.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url({{FONTES}}/Poppins-600.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url({{FONTES}}/Poppins-700.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url({{FONTES}}/Poppins-800.woff2)}
+@font-face{font-family:Pinyon;src:url({{FONTES}}/PinyonScript-400.woff2)}
+body{margin:0}
+.peca{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Poppins;color:#111010}
+.abs{position:absolute}
+.sombra{filter:drop-shadow(0 12px 16px rgba(17,16,16,.35))}
+.grao{position:absolute;inset:0;background:url({{TEXTURAS}}/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none;z-index:50}
+.micro{position:absolute;font-size:20px;font-weight:600;letter-spacing:1px}
+.caixa{display:inline-block;background:#111010;color:#f3eee5;padding:2px 16px 6px;line-height:1}
+.cantos>i{position:absolute;width:14px;height:14px;background:#c5a059}
+</style></head><body>
+<!-- CHAVES: CAIXA (palavra na caixa), TITULO (linhas com <br>), CURSIVA (palavra/frase cursiva), PESSOA (recorte png), CANTO_SE, CANTO_SD, CANTO_IE, CANTO_ID -->
+<div class="peca" id="1-pessoa" style="background:#efe6d6 url({{TEXTURAS}}/papel.jpg) center/cover">
+  <div class="abs" style="left:-40px;top:520px;font-family:Pinyon;font-size:420px;color:rgba(197,160,89,.16);transform:rotate(-8deg);white-space:nowrap">{{CURSIVA}}</div>
+  <div class="micro" style="left:54px;top:44px">{{CANTO_SE}}</div><div class="micro" style="right:54px;top:44px">{{CANTO_SD}}</div>
+  <div class="micro" style="left:54px;bottom:40px;z-index:9">{{CANTO_IE}}</div><div class="micro" style="right:54px;bottom:40px;z-index:9">{{CANTO_ID}}</div>
+  <div class="abs" style="left:64px;top:150px;z-index:4">
+    <div class="caixa" style="font-size:58px;font-weight:600;transform:rotate(-2deg);position:relative;top:60px;left:-6px">{{CAIXA}}</div>
+    <div style="font-weight:800;font-size:128px;line-height:.9;letter-spacing:-6px;margin-left:250px">{{TITULO}}</div>
+    <div style="font-family:Pinyon;font-size:92px;line-height:1;color:#c5a059;text-align:right;margin-top:-6px;margin-right:-10px">{{CURSIVA}}</div>
+  </div>
+  <img class="abs sombra" src="{{PESSOA}}" style="left:50%;bottom:0;height:820px;transform:translateX(-50%);z-index:3">
+  <svg class="abs" width="70" height="70" viewBox="0 0 24 24" style="left:90px;top:640px;z-index:5"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#c5a059"/></svg>
+  <svg class="abs" width="54" height="54" viewBox="0 0 24 24" style="right:110px;top:700px;transform:rotate(18deg);z-index:5"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#111010"/></svg>
+  <svg class="abs" width="46" height="46" viewBox="0 0 24 24" style="left:150px;top:1140px;z-index:5"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#2b2927"/></svg>
+  <div class="grao"></div>
+</div></body></html>

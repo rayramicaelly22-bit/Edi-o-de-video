@@ -80,6 +80,32 @@ Receita da capa (1080x1350):
 
 Depois de renderizar, olhe o PNG inteiro e dê zoom nos adesivos: recorte que veio com pedaço de fundo é refeito, guardando só o maior bloco (scipy `ndimage.label`).
 
+## Os 5 modelos prontos (pasta `modelos/`)
+
+A Rayra pediu os 5 modelos das referências dela prontos pra usar, em colagem, nas cores e fontes da loja. Cada um é um HTML com campos `{{CHAVE}}` (as chaves estão no comentário no topo de cada arquivo). Para montar:
+
+```bash
+python3 templates/montar.py <modelo> dados.json pasta-saida
+```
+
+As texturas (papel, papel com estrelas, quadriculado, grão) são geradas na hora por `templates/texturas.py`, então nada de imagem de terceiros no repositório.
+
+| Modelo | Referência | Quando usar |
+|---|---|---|
+| `1-pessoa` | psicóloga com caixa "Como" + título pesado + cursiva | quando tem foto da Rayra ou de cliente autorizada, recortada |
+| `2-foto-inteira` | "hábitos canceláveis" | **cena de filme ou meme de fundo, texto por cima** (o preferido dela em 30/12/2026, capa da Legging cansada) |
+| `3-oval-reticula` | "A violência não termina" | cena dramática no espelho oval com renda, cenas laterais em retícula |
+| `4-receita` | "Vou te receitar um gato" | título pesado + oval horizontal + figurinhas engraçadas + estrelas bordadas |
+| `5-quadro-grade` | "Minha criatividade não trabalha com a sua urgência" | frase provocativa, quadro com cantos, objeto repetido 3x embaixo |
+
+Peças de cada modelo:
+- **Oval:** `pecas_pop.py oval foto saida.png [--pb] --borda ouro|renda`
+- **Cena com retícula:** `pecas_pop.py cena foto saida.png --reticula`
+- **Figurinha com contorno branco:** `pecas_pop.py figurinha recorte.png saida.png`. Se o recorte trouxer pedaço de fundo, fique só com o maior bloco.
+- **Figurinha engraçada da legging:** a Rayra gostou de usar uma peça com cara de "legging que já passou do ponto" (ex.: legging jeans estampada com fivela de strass) como a piada da capa. Peça a imagem a ela.
+
+No modelo 2, a fala do personagem vira o título ("eu nunca vou / te abandonar.") e a virada da loja vai na etiqueta pontilhada ("isso não serve pra aquela **legging cansada**").
+
 ## Passo a passo
 
 1. **Leia o carrossel inteiro** e ache a ideia central em uma frase (ex.: "a legging já deu o que tinha que dar").

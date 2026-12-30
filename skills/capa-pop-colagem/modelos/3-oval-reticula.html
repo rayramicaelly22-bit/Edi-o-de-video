@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:400;src:url({{FONTES}}/Poppins-400.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url({{FONTES}}/Poppins-600.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url({{FONTES}}/Poppins-700.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url({{FONTES}}/Poppins-800.woff2)}
+@font-face{font-family:Pinyon;src:url({{FONTES}}/PinyonScript-400.woff2)}
+body{margin:0}
+.peca{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Poppins;color:#111010}
+.abs{position:absolute}
+.sombra{filter:drop-shadow(0 12px 16px rgba(17,16,16,.35))}
+.grao{position:absolute;inset:0;background:url({{TEXTURAS}}/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none;z-index:50}
+.micro{position:absolute;font-size:20px;font-weight:600;letter-spacing:1px}
+.caixa{display:inline-block;background:#111010;color:#f3eee5;padding:2px 16px 6px;line-height:1}
+.cantos>i{position:absolute;width:14px;height:14px;background:#c5a059}
+</style></head><body>
+<!-- CHAVES: TITULO (até 3 linhas curtas com <br>), CAIXA (subtítulo na caixa), OVAL (png de pecas_pop oval --borda renda), LATERAL_E, LATERAL_D (cenas em retícula), CANTO_SE, CANTO_SD, CANTO_IE, CANTO_ID -->
+<div class="peca" id="3-oval-reticula" style="background:#f3eee5 url({{TEXTURAS}}/papel.jpg) center/cover">
+  <div class="micro" style="left:54px;top:44px">{{CANTO_SE}}</div><div class="micro" style="right:54px;top:44px">{{CANTO_SD}}</div>
+  <div class="micro" style="left:54px;bottom:40px">{{CANTO_IE}}</div><div class="micro" style="right:54px;bottom:40px">{{CANTO_ID}}</div>
+  <div class="abs" style="left:0;top:100px;width:1080px;text-align:center;z-index:6">
+    <div style="font-weight:800;font-size:146px;line-height:.86;letter-spacing:-9px">{{TITULO}}</div>
+    <div style="margin-top:18px"><span class="caixa" style="font-size:44px;font-weight:600;background:#c5a059;color:#111010;padding:6px 22px 10px">{{CAIXA}}</span></div>
+  </div>
+  <div class="abs" style="left:-30px;top:660px;width:400px;height:330px;background:url({{LATERAL_E}}) center/cover;transform:rotate(-2deg);z-index:2"></div>
+  <div class="abs" style="right:-30px;top:640px;width:400px;height:330px;background:url({{LATERAL_D}}) center/cover;transform:rotate(2deg);z-index:2"></div>
+  <img class="abs sombra" src="{{OVAL}}" style="left:50%;top:590px;height:660px;transform:translateX(-50%);z-index:4">
+  <svg class="abs" width="70" height="70" viewBox="0 0 24 24" style="left:120px;top:560px;z-index:5"><path d="M12 0C13 7 17 11 24 12C17 13 13 17 12 24C11 17 7 13 0 12C7 11 11 7 12 0Z" fill="#c5a059"/></svg>
+  <svg class="abs" width="60" height="60" viewBox="0 0 24 24" style="right:150px;top:1080px;z-index:5"><path d="M12 1l3.1 6.9 7.4.7-5.6 5 1.7 7.4L12 17.3 5.4 21l1.7-7.4-5.6-5 7.4-.7z" fill="#111010"/></svg>
+  <svg class="abs" width="260" height="120" viewBox="0 0 260 120" style="left:40px;top:1040px;z-index:5"><path d="M10 80 C40 20 90 20 90 60 C90 95 50 95 60 65 C75 25 150 30 170 70 C185 100 230 90 250 40" fill="none" stroke="#2b2927" stroke-width="5" stroke-linecap="round"/></svg>
+  <div class="grao"></div>
+</div></body></html>

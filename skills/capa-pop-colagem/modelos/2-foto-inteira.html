@@ -1,0 +1,33 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:400;src:url({{FONTES}}/Poppins-400.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url({{FONTES}}/Poppins-600.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url({{FONTES}}/Poppins-700.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url({{FONTES}}/Poppins-800.woff2)}
+@font-face{font-family:Pinyon;src:url({{FONTES}}/PinyonScript-400.woff2)}
+body{margin:0}
+.peca{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Poppins;color:#111010}
+.abs{position:absolute}
+.sombra{filter:drop-shadow(0 12px 16px rgba(17,16,16,.35))}
+.grao{position:absolute;inset:0;background:url({{TEXTURAS}}/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none;z-index:50}
+.micro{position:absolute;font-size:20px;font-weight:600;letter-spacing:1px}
+.caixa{display:inline-block;background:#111010;color:#f3eee5;padding:2px 16px 6px;line-height:1}
+.cantos>i{position:absolute;width:14px;height:14px;background:#c5a059}
+</style></head><body>
+<!-- CHAVES: FOTO (fundo), TITULO (sans), CURSIVA (dourada), ETIQUETA (pode ter <b>), FIGURINHA (png com contorno branco), CANTO_SE, CANTO_SD, RODAPE -->
+<div class="peca" id="2-foto-inteira" style="background:#111 url({{FOTO}}) center/cover">
+  <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(10,8,8,.55) 0%,rgba(10,8,8,.08) 38%,rgba(10,8,8,0) 55%,rgba(10,8,8,.45) 100%)"></div>
+  <div class="abs" style="left:60px;top:54px;font-weight:600;font-size:26px;color:#f3eee5">{{CANTO_SE}}</div>
+  <div class="abs" style="right:60px;top:54px;font-weight:700;font-size:26px;color:#f3eee5">{{CANTO_SD}}</div>
+  <div class="abs" style="left:0;top:118px;width:1080px;text-align:center;font-weight:700;font-size:132px;line-height:1;letter-spacing:-6px;color:#fbf6ee;text-shadow:0 4px 24px rgba(0,0,0,.35)">{{TITULO}}</div>
+  <div class="abs" style="left:0;top:236px;width:1080px;text-align:center;font-family:Pinyon;font-size:168px;line-height:1;color:#c5a059;text-shadow:0 2px 6px rgba(0,0,0,.6),0 6px 26px rgba(0,0,0,.55)">{{CURSIVA}}</div>
+  <img class="abs" src="{{FIGURINHA}}" style="left:-28px;top:700px;width:240px;transform:rotate(-16deg);filter:drop-shadow(0 12px 18px rgba(0,0,0,.45))">
+  <div class="abs" style="left:300px;top:930px;transform:rotate(-2deg);background:#2b2927;border:3px dashed rgba(243,238,229,.85);padding:26px 46px;text-align:center;color:#f3eee5;font-size:46px;line-height:1.12;box-shadow:0 14px 30px rgba(0,0,0,.4)">
+    <span class="abs" style="left:-12px;top:-12px;width:22px;height:22px;background:#c5a059"></span><span class="abs" style="right:-12px;top:-12px;width:22px;height:22px;background:#c5a059"></span>
+    <span class="abs" style="left:-12px;bottom:-12px;width:22px;height:22px;background:#c5a059"></span><span class="abs" style="right:-12px;bottom:-12px;width:22px;height:22px;background:#c5a059"></span>
+    <span class="abs" style="left:50%;top:-12px;width:46px;height:20px;margin-left:-23px;background:#c5a059"></span><span class="abs" style="left:50%;bottom:-12px;width:46px;height:20px;margin-left:-23px;background:#c5a059"></span>
+    {{ETIQUETA}}
+  </div>
+  <div class="abs" style="left:60px;bottom:52px;font-weight:600;font-size:24px;letter-spacing:4px;color:#f3eee5">{{RODAPE}}</div>
+  <div class="abs" style="right:60px;bottom:52px;font-weight:700;font-size:24px;letter-spacing:4px;color:#c5a059">ARRASTA</div>
+  <div class="grao"></div>
+</div></body></html>

@@ -1,0 +1,31 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Poppins;font-weight:400;src:url({{FONTES}}/Poppins-400.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url({{FONTES}}/Poppins-600.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url({{FONTES}}/Poppins-700.woff2)}
+@font-face{font-family:Poppins;font-weight:800;src:url({{FONTES}}/Poppins-800.woff2)}
+@font-face{font-family:Pinyon;src:url({{FONTES}}/PinyonScript-400.woff2)}
+body{margin:0}
+.peca{width:1080px;height:1350px;position:relative;overflow:hidden;font-family:Poppins;color:#111010}
+.abs{position:absolute}
+.sombra{filter:drop-shadow(0 12px 16px rgba(17,16,16,.35))}
+.grao{position:absolute;inset:0;background:url({{TEXTURAS}}/grao.png);mix-blend-mode:overlay;opacity:.2;pointer-events:none;z-index:50}
+.micro{position:absolute;font-size:20px;font-weight:600;letter-spacing:1px}
+.caixa{display:inline-block;background:#111010;color:#f3eee5;padding:2px 16px 6px;line-height:1}
+.cantos>i{position:absolute;width:14px;height:14px;background:#c5a059}
+</style></head><body>
+<!-- CHAVES: CANTO_SE, CANTO_SD, SELO (texto curto no selo central), QUADRO (frase de abertura, pode ter <b>), TITULO_1 (linhas douradas, <br>), TITULO_2 (última linha preta), OBJETO (png repetido 3x embaixo) -->
+<div class="peca" id="5-quadro-grade" style="background:#f3eee5 url({{TEXTURAS}}/grade.jpg) center/cover">
+  <div class="micro" style="left:60px;top:52px;font-size:20px;line-height:1.15">{{CANTO_SE}}</div>
+  <div class="micro" style="right:60px;top:52px;font-size:20px;line-height:1.15;text-align:right">{{CANTO_SD}}</div>
+  <svg class="abs" width="96" height="96" viewBox="0 0 24 24" style="left:492px;top:30px"><path d="M12 0l2 4 4-2 0 4.5 4.5 0-2 4 4 2-4 2 2 4-4.5 0 0 4.5-4-2-2 4-2-4-4 2 0-4.5-4.5 0 2-4-4-2 4-2-2-4 4.5 0 0-4.5 4 2z" fill="#c5a059"/></svg>
+  <div class="abs" style="left:492px;top:65px;width:96px;text-align:center;font-size:17px;font-weight:700">{{SELO}}</div>
+  <div class="abs" style="left:0;width:1080px;top:180px;text-align:center"><div style="display:inline-block;position:relative;border:2px solid #2b2927;padding:16px 40px;font-size:36px;line-height:1.25;color:#2b2927">
+    <i class="abs" style="left:-8px;top:-8px;width:12px;height:12px;background:#2b2927"></i><i class="abs" style="right:-8px;top:-8px;width:12px;height:12px;background:#2b2927"></i>
+    <i class="abs" style="left:-8px;bottom:-8px;width:12px;height:12px;background:#2b2927"></i><i class="abs" style="right:-8px;bottom:-8px;width:12px;height:12px;background:#2b2927"></i>{{QUADRO}}</div></div>
+  <div class="abs" style="left:0;width:1080px;top:360px;text-align:center;font-weight:800;font-size:112px;line-height:1;letter-spacing:-5px;color:#c5a059">{{TITULO_1}}</div>
+  <div class="abs" style="left:0;width:1080px;top:584px;text-align:center;font-weight:800;font-size:112px;line-height:1;letter-spacing:-5px;color:#111010">{{TITULO_2}}</div>
+  <img class="abs sombra" src="{{OBJETO}}" style="left:-150px;bottom:-60px;height:560px">
+  <img class="abs sombra" src="{{OBJETO}}" style="left:50%;bottom:-40px;height:600px;transform:translateX(-50%)">
+  <img class="abs sombra" src="{{OBJETO}}" style="right:-150px;bottom:-60px;height:560px">
+  <div class="grao"></div>
+</div></body></html>
