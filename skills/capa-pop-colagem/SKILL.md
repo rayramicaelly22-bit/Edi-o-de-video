@@ -60,6 +60,26 @@ Identidade da loja, regras de conteúdo e lições continuam valendo: leia `../t
 | Seta desenhada | Só a seta/rabisco do Canva que ela já aprovou (`MAHfNGSMoFA`), solta. Nunca colada numa pílula |
 | @ do criador nos cantos | `@taniamodafitness_` e "TÂNIA MODA FASHION" em cima; "ARRASTA PRO LADO" e o tema embaixo |
 
+## Como montar: em HTML, não pela API do Canva (aprovado em 30/12/2026)
+
+A Rayra reprovou a versão montada direto no Canva ("ainda não gostei"). A API do Canva não faz sombra de adesivo, borda de papel, fita translúcida, papel rasgado nem letra gigante sobreposta. O padrão aprovado é o mesmo do carrossel do feed pessoal dela (estilo Grécia antiga, skill social-media-rayra, seção "Modelo visual de carrossel"), só que nas cores e fontes da loja.
+
+**Monte em HTML e renderize** com `node ../tania-moda-design/templates/render.js arquivo.html pasta-saida`. O modelo pronto é `exemplos/capa-legging-cansada.html`: copie e troque textos e imagens.
+
+Receita da capa (1080x1350):
+- **Fundo de papel** com textura (gere com ruído em Python ou use papel real que ela mandar), nunca bege chapado.
+- **Faixa do @ no topo:** faixa preta girada -2°, de borda a borda, com "@TANIAMODAFITNESS_ · " repetido em Poppins 700 bege, espaçado.
+- **Palavra principal gigante** em Poppins 800, ~230px, letter-spacing -10px, preta, atrás da imagem.
+- **Imagem-gancho no centro, na frente das letras:** a cena em P&B no oval com anel dourado (`pecas_pop.py oval --pb --borda ouro`), sombra `drop-shadow(0 12px 16px rgba(17,16,16,.35))` e uma fita dourada translúcida em cima.
+- **Fala do meme:** caixa preta com letra bege em Poppins 800 e sombra dura dourada (`box-shadow:6px 6px 0 #c5a059`), girada uns 5°, cruzando a borda do oval perto do rosto do personagem.
+- **Palavra de efeito em Pinyon** (~290px), cruzando a parte de baixo do oval, com brilho bege em volta (`text-shadow:0 0 18px #f6eee3`).
+- **Etiqueta pontilhada** com 4 quadradinhos nos cantos (a "seleção do Figma"), girada -3°, com o subtítulo e um trecho em negrito.
+- **Adesivos dos produtos** com borda de papel bege (~16px), girados de 8° a 30°, com sombra, saindo pelas bordas da arte. Um com fita por cima.
+- **2 ou 3 estrelinhas de 4 pontas** em SVG (dourado ou preto).
+- **Rodapé de papel rasgado preto** (clip-path) com uma frase curta em Pinyon dourada à esquerda e "ARRASTA PRO LADO" à direita.
+
+Depois de renderizar, olhe o PNG inteiro e dê zoom nos adesivos: recorte que veio com pedaço de fundo é refeito, guardando só o maior bloco (scipy `ndimage.label`).
+
 ## Passo a passo
 
 1. **Leia o carrossel inteiro** e ache a ideia central em uma frase (ex.: "a legging já deu o que tinha que dar").
@@ -74,7 +94,7 @@ Identidade da loja, regras de conteúdo e lições continuam valendo: leia `../t
    - Link público direto da imagem: tente `upload-asset-from-url` no Canva.
    - Avise uma vez que cena de filme é material com direito autoral (uso em meme é comum, mas o risco é dela). Não insista.
 4. **Prepare as peças** com `templates/pecas_pop.py` (oval, cena em P&B ou retícula, figurinha). Para recortar pessoa ou objeto antes, use `../tania-moda-design/templates/recorte.py`. Suba no Canva com `create-upload-url` e use o `media_id` no `add_image`.
-5. **Monte no Canva** (1080x1350), seguindo a grade abaixo.
+5. **Monte em HTML** (veja "Como montar" acima). Use a grade abaixo só como referência de zonas.
 6. **Confira** com o checklist e mande o PNG da capa com 1 linha dizendo qual gancho usou e o que dá para trocar.
 
 ## Grade da capa (1080x1350)
